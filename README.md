@@ -4,7 +4,7 @@ Trang thông tin, bảng tin kỹ thuật và kho tra cứu **Antigravity Skills
 
 - **Website:** https://minhquandev.ggff.net/
 - **Repository:** https://github.com/azmedia2006/minhquandev.ggff.net
-- **Tác giả:** Đoàn Minh Quân (`doanminhquan3322@gmail.com`)
+- **Tác giả:** Đoàn Minh Quân (`doanminhquan3322@gmail.com` · [@minhquan247](https://github.com/minhquan247))
 
 ---
 
