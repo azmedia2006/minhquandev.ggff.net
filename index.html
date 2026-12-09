@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-    <title>Antigravity — Tra cứu Lệnh &amp; Skills</title>
-    <meta name="description" content="Tra cứu nhanh toàn bộ 20 Slash Commands &amp; Skills trên Google Antigravity.">
+    <title>Antigravity — Lệnh, Skills &amp; Mẹo thực chiến</title>
+    <meta name="description" content="Tra cứu nhanh toàn bộ 20 Slash Commands &amp; Skills trên Antigravity kèm hướng dẫn Verify không cần SMS và quét ưu đãi Google One.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://minhquandev.ggff.net/">
-    <meta property="og:title" content="Antigravity — Tra cứu Lệnh &amp; Skills">
-    <meta property="og:description" content="Danh sách đầy đủ 20 lệnh tích hợp sẵn giúp điều khiển hội thoại, chạy tự động hóa đa tác tử và mở rộng hệ thống.">
+    <meta property="og:title" content="Antigravity — Lệnh, Skills &amp; Mẹo thực chiến">
+    <meta property="og:description" content="Danh sách đầy đủ 20 lệnh tích hợp sẵn, hướng dẫn Verify QR bằng Google Lens và mẹo quét gói ẩn Google One.">
     <meta name="theme-color" content="#f3f5f9" id="themeColorMeta">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -18,7 +18,7 @@
     <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
     <link rel="icon" type="image/svg+xml" href="./icon.svg">
     <link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png">
-    <link rel="stylesheet" href="./styles.css?v=1">
+    <link rel="stylesheet" href="./styles.css?v=2">
 </head>
 <body>
     <header class="topbar">
@@ -39,7 +39,7 @@
                     <span class="search-ico">
                         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7.5"/><line x1="20" y1="20" x2="16.4" y2="16.4"/></svg>
                     </span>
-                    <input type="text" id="searchInput" class="search-input" placeholder="Tìm lệnh (plan, swarm...)" autocomplete="off">
+                    <input type="text" id="searchInput" class="search-input" placeholder="Tìm lệnh hoặc mẹo (plan, sms, google one...)" autocomplete="off">
                     <button class="search-clear" id="clearSearch" aria-label="Xóa tìm kiếm">&times;</button>
                 </div>
                 <button class="pwa-btn hidden" id="installBtn" aria-label="Cài ứng dụng PWA" title="Cài ứng dụng ra màn hình chính">
@@ -90,12 +90,12 @@
             </div>
 
             <div class="side-group">
-                <div class="side-title">Nhóm lệnh</div>
+                <div class="side-title">Danh mục</div>
                 <ul class="side-list">
                     <li>
                         <button class="side-btn active" data-filter="all">
-                            <span>Tất cả lệnh</span>
-                            <span class="side-count">20</span>
+                            <span>Tất cả mục</span>
+                            <span class="side-count">22</span>
                         </button>
                     </li>
                     <li>
@@ -114,6 +114,12 @@
                         <button class="side-btn" data-filter="system">
                             <span>Hệ thống &amp; Mở rộng</span>
                             <span class="side-count">8</span>
+                        </button>
+                    </li>
+                    <li>
+                        <button class="side-btn" data-filter="guides">
+                            <span>Mẹo &amp; Hướng dẫn</span>
+                            <span class="side-count">2</span>
                         </button>
                     </li>
                 </ul>
@@ -305,19 +311,44 @@
                         </li>
                 </ul>
             </div>
+
+            <div class="side-group">
+                <div class="side-title">
+                    <span class="token-dot dot-emerald"></span>
+                    <span>Mẹo &amp; Hướng dẫn</span>
+                </div>
+                <ul class="side-list">
+                        <li>
+                            <a href="#guide-verify-qr" class="side-link">
+                                <span class="side-link-left">
+                                    <span class="token-dot dot-emerald"></span>
+                                    <span>Verify QR (No SMS)</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#guide-google-one" class="side-link">
+                                <span class="side-link-left">
+                                    <span class="token-dot dot-rose"></span>
+                                    <span>Google One 400GB/5TB</span>
+                                </span>
+                            </a>
+                        </li>
+                </ul>
+            </div>
         </aside>
 
         <main class="content">
             <section class="hero">
                 <div class="hero-code-bar">
                     <span class="code-dots"><span></span><span></span><span></span></span>
-                    <span class="hero-path">antigravity / <b>slash-commands</b> · pwa</span>
+                    <span class="hero-path">antigravity / <b>skills &amp; guides</b> · pwa</span>
                 </div>
-                <h1>Tra cứu <span class="hero-rainbow-word">Lệnh &amp; Skills</span> trên Antigravity</h1>
-                <p>Danh sách đầy đủ 20 lệnh tích hợp sẵn giúp điều khiển hội thoại, chạy tự động hóa đa tác tử và mở rộng hệ thống. Bấm nhanh vào nút để sao chép lệnh hoặc câu mẫu.</p>
+                <h1>Tra cứu <span class="hero-rainbow-word">Lệnh, Skills &amp; Mẹo</span> Antigravity</h1>
+                <p>Danh sách đầy đủ 20 lệnh tích hợp sẵn cùng hướng dẫn Verify Antigravity không cần SMS bằng Google Lens và quy trình quét ưu đãi ẩn Google One (AI Plus 400GB / AI Pro 5TB).</p>
                 <div class="hero-bar">
                     <div class="pill-scroll">
-                        <button class="filter-pill active" data-filter="all">Tất cả (20)</button>
+                        <button class="filter-pill active" data-filter="all">Tất cả (22)</button>
                         <button class="filter-pill" data-filter="control">
                             <span class="token-dot dot-cyan"></span>
                             <span>Điều khiển &amp; Kế hoạch</span>
@@ -330,8 +361,12 @@
                             <span class="token-dot dot-violet"></span>
                             <span>Hệ thống &amp; Mở rộng</span>
                         </button>
+                        <button class="filter-pill" data-filter="guides">
+                            <span class="token-dot dot-emerald"></span>
+                            <span>Mẹo &amp; Hướng dẫn</span>
+                        </button>
                     </div>
-                    <div class="stat-pill">Hiển thị <strong id="visibleCount">20</strong>/20</div>
+                    <div class="stat-pill">Hiển thị <strong id="visibleCount">22</strong>/22</div>
                 </div>
             </section>
 
@@ -831,8 +866,126 @@
                 </div>
             </section>
 
+            <section class="section-block" data-section="guides">
+                <div class="section-head">
+                    <div class="section-title-row">
+                        <span class="section-bar dot-emerald"></span>
+                        <h2>Mẹo &amp; Hướng dẫn thực chiến</h2>
+                    </div>
+                    <p>Tổng hợp mẹo vượt bước SMS Verify khi đăng nhập Antigravity và quy trình quét gói ưu đãi ẩn trên backend Google One.</p>
+                </div>
+                <div class="guide-grid">
+                    <article
+                        class="guide-card t-emerald"
+                        id="guide-verify-qr"
+                        data-group="guides"
+                        data-search="verify antigravity không cần sms google lens quét mã qr xác minh trực tiếp không dùng zalo bên thứ ba email"
+                    >
+                        <div class="cmd-top">
+                            <div class="cmd-left">
+                                <span class="cmd-name">#verify-no-sms</span>
+                                <span class="cmd-badge">Mẹo Verify · Google Lens</span>
+                            </div>
+                        </div>
+                        <div class="guide-title">Hướng dẫn Verify Antigravity không cần SMS</div>
+                        <p class="guide-lead">
+                            Khi gặp yêu cầu <strong>SMS Verify</strong> lúc đăng nhập Antigravity, đừng vội gửi SMS. Hãy thử dùng <strong>Google Lens</strong> quét mã QR để thực hiện xác minh trực tiếp.
+                        </p>
+                        <ol class="guide-steps">
+                            <li>
+                                <span class="step-num">1</span>
+                                <span><strong>Chỉ sử dụng Google Lens</strong> để quét mã QR hiển thị trên màn hình xác minh.</span>
+                            </li>
+                            <li>
+                                <span class="step-num">2</span>
+                                <span><strong>Không cần gửi SMS Verify</strong> trong quy trình này.</span>
+                            </li>
+                            <li>
+                                <span class="step-num">3</span>
+                                <span>Điện thoại dùng để quét <strong>không cần đăng nhập</strong> sẵn tài khoản email đang cần xác minh.</span>
+                            </li>
+                        </ol>
+                        <p class="guide-lead">
+                            Thực hiện đúng quy trình có thể hoàn tất Verify mà không cần SMS (tùy từng trường hợp và yêu cầu xác minh của Google tại thời điểm đăng nhập).
+                        </p>
+                        <div class="guide-warn">
+                            <strong>LƯU Ý:</strong> Không sử dụng <strong>Zalo</strong> hoặc bất kỳ ứng dụng quét QR bên thứ ba nào khác — chỉ dùng <strong>Google Lens</strong>.
+                        </div>
+                    </article>
+
+                    <article
+                        class="guide-card t-rose"
+                        id="guide-google-one"
+                        data-group="guides"
+                        data-search="google one gói miễn phí ẩn backend ai plus 400gb 12 tháng ai pro 5tb ldplayer 9 android 9 mumu android 15 webview màn hình trắng script 1 16 17 18 thanh toán 0 đồng tài khoản phụ"
+                    >
+                        <div class="cmd-top">
+                            <div class="cmd-left">
+                                <span class="cmd-name">#google-one-hidden-plan</span>
+                                <span class="cmd-badge warn">Cần tài khoản phụ · Tự kiểm tra 0đ</span>
+                            </div>
+                        </div>
+                        <div class="guide-title">Quét gói miễn phí ẩn backend Google One (AI Plus 400GB / AI Pro 5TB)</div>
+                        <p class="guide-lead">
+                            <strong>Nguyên lý cốt lõi:</strong> Sử dụng giả lập để vượt qua giới hạn giao diện chính thức, tự động quét toàn bộ điều kiện nhận ưu đãi chưa được kích hoạt trong tài khoản rồi ép mở trang thanh toán Google Play (cộng đồng ghi nhận quét ra <strong>AI Plus 400GB miễn phí 12 tháng</strong> và bản dùng thử <strong>AI Pro 5TB</strong>).
+                        </p>
+                        <ol class="guide-steps">
+                            <li>
+                                <span class="step-num">1</span>
+                                <span><strong>Chọn đúng giả lập:</strong> Bắt buộc dùng <strong>LDPlayer 9 (Android 9)</strong>. Tránh dùng <strong>MuMu Android 15</strong> vì phiên bản WebView cũ khiến bước xác minh con người bị kẹt ở màn hình trắng.</span>
+                            </li>
+                            <li>
+                                <span class="step-num">2</span>
+                                <span><strong>Đăng nhập &amp; chạy script:</strong> Đăng nhập tài khoản Google cần thử vào giả lập, giải nén rồi chạy script quét ưu đãi.</span>
+                            </li>
+                            <li>
+                                <span class="step-num">3</span>
+                                <span><strong>Chuẩn bị môi trường:</strong> Khi terminal nhận diện được thiết bị giả lập, nhập <span class="chip-code">1</span> để chạy <strong>«Chuẩn bị môi trường bằng một cú nhấp»</strong>.</span>
+                            </li>
+                            <li>
+                                <span class="step-num">4</span>
+                                <span><strong>Chọn chế độ quét trong menu:</strong> Nhập <span class="chip-code">16</span>, <span class="chip-code">17</span> hoặc <span class="chip-code">18</span> tùy mục tiêu (chi tiết bên dưới).</span>
+                            </li>
+                            <li>
+                                <span class="step-num">5</span>
+                                <span><strong>Đối chiếu trước khi bấm đăng ký:</strong> Khi script mở trang thanh toán Google Play, <strong>tự mắt kiểm tra kỹ mục «Hôm nay» phải hiển thị 0 đồng</strong>, đối chiếu chắc chắn rồi mới tự tay bấm đăng ký.</span>
+                            </li>
+                        </ol>
+                        <div class="guide-options">
+                            <div class="guide-opt">
+                                <div class="guide-opt-head">
+                                    <span class="guide-opt-code">Menu 16</span>
+                                    <button class="btn-mini" data-copy="16">Copy</button>
+                                </div>
+                                <div class="guide-opt-title">Gói miễn phí toàn bộ</div>
+                                <div class="guide-opt-desc">Quét tất cả ưu đãi miễn phí khả dụng trên tài khoản.</div>
+                            </div>
+                            <div class="guide-opt">
+                                <div class="guide-opt-head">
+                                    <span class="guide-opt-code">Menu 17</span>
+                                    <button class="btn-mini" data-copy="17">Copy</button>
+                                </div>
+                                <div class="guide-opt-title">Gói an toàn</div>
+                                <div class="guide-opt-desc">Lựa chọn ưu tiên độ ổn định khi muốn chạy chắc ăn.</div>
+                            </div>
+                            <div class="guide-opt">
+                                <div class="guide-opt-head">
+                                    <span class="guide-opt-code">Menu 18</span>
+                                    <button class="btn-mini" data-copy="18">Copy</button>
+                                </div>
+                                <div class="guide-opt-title">Thử chồng hai gói Pro</div>
+                                <div class="guide-opt-desc">Kiểm tra khả năng áp dụng chồng ưu đãi Pro.</div>
+                            </div>
+                        </div>
+                        <div class="guide-warn">
+                            <strong>CẢNH BÁO RỦI RO:</strong> Cách ép gọi giao diện ẩn có thể bị Google vá bất cứ lúc nào. Tuyệt đối <strong>không dùng tài khoản chính</strong> đang gắn tài sản quan trọng để thử — chỉ sử dụng <strong>tài khoản phụ nhàn rỗi</strong>.
+                        </div>
+                    </article>
+                </div>
+            </section>
+
             <div class="empty-state" id="emptyState">
-                <p>Không tìm thấy lệnh nào khớp với từ khóa của bạn.</p>
+                <p>Không tìm thấy mục nào khớp với từ khóa của bạn.</p>
                 <button class="btn-primary-pill" id="resetBtn">Hiển thị lại tất cả</button>
             </div>
 
@@ -849,6 +1002,6 @@
 
     <div class="toast" id="toast"></div>
 
-    <script src="./script.js?v=1"></script>
+    <script src="./script.js?v=2"></script>
 </body>
 </html>

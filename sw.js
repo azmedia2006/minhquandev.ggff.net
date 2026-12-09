@@ -1,9 +1,9 @@
-const CACHE_NAME = 'antigravity-pwa-v1';
+const CACHE_NAME = 'antigravity-pwa-v2';
 const ASSETS = [
   './',
   './index.html',
-  './styles.css',
-  './script.js',
+  './styles.css?v=2',
+  './script.js?v=2',
   './manifest.webmanifest',
   './icon-180.png',
   './icon-192.png',

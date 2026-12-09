@@ -145,7 +145,7 @@
 
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => {
-      navigator.serviceWorker.register('./sw.js?v=1').then((reg) => {
+      navigator.serviceWorker.register('./sw.js?v=2').then((reg) => {
         reg.update();
         reg.addEventListener('updatefound', () => {
           const nw = reg.installing;
@@ -168,7 +168,7 @@
 
     sections.forEach((sec) => {
       const secKey = sec.dataset.section;
-      const cards = sec.querySelectorAll('.cmd-card');
+      const cards = sec.querySelectorAll('.cmd-card, .guide-card');
       let count = 0;
 
       cards.forEach((card) => {
