@@ -34,6 +34,12 @@
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
+html,
+body {
+  width: 100%;
+  overflow-x: clip;
+}
+
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
   background: radial-gradient(circle at 15% 10%, rgba(13, 148, 102, 0.08), transparent 45%), var(--bg);
@@ -368,4 +374,7 @@ body {
 @media (max-width: 600px) {
   .strip-links a { display: none; }
   .stepper-tabs { grid-template-columns: 1fr; }
+  .studio { padding: 16px 12px 56px; gap: 16px; }
+  .phone-stage { padding: 14px; border-radius: 20px; }
+  .editorial-head, .stepper-card { padding: 18px 16px; border-radius: 18px; }
 }
