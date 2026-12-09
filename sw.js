@@ -1,15 +1,18 @@
-const CACHE_NAME = 'antigravity-pwa-v3';
+const CACHE_NAME = 'antigravity-pwa-v4';
 const ASSETS = [
   '/',
   '/index.html',
+  '/news.css?v=4',
+  '/verify.css?v=4',
+  '/lab.css?v=4',
+  '/styles.css?v=3',
+  '/script.js?v=4',
   '/skills-antigravity/',
   '/skills-antigravity/index.html',
   '/verify-antigravity-khong-can-sms/',
   '/verify-antigravity-khong-can-sms/index.html',
   '/san-goi-google-one-an/',
   '/san-goi-google-one-an/index.html',
-  '/styles.css?v=3',
-  '/script.js?v=3',
   '/manifest.webmanifest',
   '/icon-180.png',
   '/icon-192.png',
