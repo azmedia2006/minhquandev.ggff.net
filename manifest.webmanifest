@@ -1,28 +1,28 @@
 {
-  "name": "Antigravity — Lệnh & Skills",
-  "short_name": "Antigravity",
-  "description": "Tra cứu nhanh toàn bộ Slash Commands & Skills trên Google Antigravity.",
-  "start_url": "./?source=pwa",
-  "scope": "./",
+  "name": "Minh Quân Dev — Antigravity & Guides",
+  "short_name": "MinhQuanDev",
+  "description": "Trang tổng hợp Lệnh & Skills Antigravity cùng hướng dẫn kỹ thuật tại minhquandev.ggff.net.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
   "display": "standalone",
   "orientation": "portrait-primary",
   "background_color": "#151721",
   "theme_color": "#1c1f2c",
   "icons": [
     {
-      "src": "./icon-192.png",
+      "src": "/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icon-512.png",
+      "src": "/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "./icon.svg",
+      "src": "/icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"

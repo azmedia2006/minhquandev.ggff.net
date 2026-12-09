@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+    <title>Quét gói miễn phí ẩn backend Google One (AI Plus 400GB / AI Pro 5TB) | minhquandev.ggff.net</title>
+    <meta name="description" content="Hướng dẫn quy trình dùng giả lập LDPlayer 9 (Android 9) chạy script quét gói miễn phí ẩn Google One AI Plus 400GB 12 tháng và AI Pro 5TB.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://minhquandev.ggff.net/san-goi-google-one-an/">
+    <meta property="og:title" content="Quét gói miễn phí ẩn backend Google One">
+    <meta property="og:description" content="Nguyên lý vượt giới hạn giao diện trên LDPlayer 9, chọn menu 1 / 16 / 17 / 18, kiểm tra 0 đồng trước khi đăng ký và lưu ý dùng tài khoản phụ.">
+    <meta name="theme-color" content="#f3f5f9" id="themeColorMeta">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="MinhQuanDev">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+    <link rel="icon" type="image/svg+xml" href="/icon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/icon-180.png">
+    <link rel="stylesheet" href="/styles.css?v=3">
+</head>
+<body>
+    <header class="topbar">
+        <span class="rainbow-line"></span>
+        <div class="topbar-inner">
+            <div class="topbar-left">
+                <button class="circle-btn menu-btn" id="menuBtn" aria-label="Mở menu">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+                </button>
+                <a href="/" class="brand">
+                    <img src="/icon-192.png" alt="Minh Quân Dev Logo" class="brand-img">
+                    <span class="brand-text">minhquandev</span>
+                    <span class="brand-pill">.ggff.net</span>
+                </a>
+            </div>
+            <div class="topbar-right">
+                <nav class="nav-pills" aria-label="Điều hướng">
+                    <a href="/" class="nav-pill">Trang chủ</a>
+                    <a href="/skills-antigravity/" class="nav-pill">Skills Antigravity</a>
+                    <a href="/verify-antigravity-khong-can-sms/" class="nav-pill">Verify QR</a>
+                    <a href="/san-goi-google-one-an/" class="nav-pill active">Google One</a>
+                </nav>
+                <button class="circle-btn" id="themeBtn" aria-label="Đổi giao diện Sáng / Tối" title="Đổi giao diện Sáng / Tối dịu mắt">
+                    <svg id="iconSun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><circle cx="12" cy="12" r="4.5"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/></svg>
+                    <svg id="iconMoon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="backdrop" id="backdrop"></div>
+
+    <aside class="sidebar" id="sidebar" style="display:none" aria-label="Menu di động">
+        <div class="sidebar-head-mobile">
+            <span class="sidebar-head-brand">
+                <img src="/icon-192.png" alt="Logo" class="brand-img" style="width:28px;height:28px">
+                <span>minhquandev</span>
+            </span>
+            <button class="circle-btn" id="closeMenuBtn" aria-label="Đóng menu" style="width:34px;height:34px">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+        </div>
+        <div class="side-group">
+            <div class="side-title">Chuyên mục</div>
+            <ul class="side-list">
+                <li><a href="/" class="side-link"><span class="side-link-left"><span class="token-dot dot-blue"></span><span>Trang chủ</span></span></a></li>
+                <li><a href="/skills-antigravity/" class="side-link"><span class="side-link-left"><span class="token-dot dot-violet"></span><span>Skills Antigravity (20)</span></span></a></li>
+                <li><a href="/verify-antigravity-khong-can-sms/" class="side-link"><span class="side-link-left"><span class="token-dot dot-emerald"></span><span>Verify QR (No SMS)</span></span></a></li>
+                <li><a href="/san-goi-google-one-an/" class="side-link"><span class="side-link-left"><span class="token-dot dot-rose"></span><span>Google One 400GB/5TB</span></span></a></li>
+            </ul>
+        </div>
+    </aside>
+    <style>@media (max-width: 1024px) { #sidebar { display: block !important; } }</style>
+
+    <main class="page-shell article-shell">
+        <div class="breadcrumb">
+            <a href="/">Trang chủ</a>
+            <span>/</span>
+            <span>Quét gói miễn phí ẩn Google One</span>
+        </div>
+
+        <article class="article-panel t-rose">
+            <div class="article-meta">
+                <span class="cmd-name">/san-goi-google-one-an</span>
+                <span class="cmd-badge warn">Thủ thuật · Rủi ro bị vá</span>
+                <button class="btn-pill" data-copy="https://minhquandev.ggff.net/san-goi-google-one-an/">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                    <span>Copy Link</span>
+                </button>
+            </div>
+
+            <h1>Quét gói miễn phí ẩn trong backend Google One (AI Plus 400GB / AI Pro 5TB)</h1>
+
+            <p class="guide-lead">
+                Cộng đồng vừa chia sẻ bộ công cụ quét điều kiện nhận ưu đãi ẩn trong backend Google One — có thể dò ra các bản dùng thử miễn phí mà giao diện chính thức không hiển thị, gói lại rồi tự động mở trang thanh toán Google Play. Đã có trường hợp quét được <strong>AI Plus 400GB miễn phí 12 tháng</strong> và bản dùng thử miễn phí <strong>AI Pro 5TB</strong>.
+            </p>
+
+            <hr class="article-divider">
+
+            <h2 class="article-section-title">Nguyên lý &amp; Lưu ý giả lập</h2>
+
+            <p class="guide-lead">
+                <strong>Nguyên lý cốt lõi:</strong> Dùng giả lập Android để vượt qua giới hạn của giao diện chính thức, tự động quét mọi điều kiện nhận ưu đãi chưa được kích hoạt trong tài khoản rồi ép mở trang thanh toán Google Play.
+            </p>
+
+            <div class="note-card">
+                <strong>Chọn giả lập bắt buộc:</strong> Nhất định phải dùng <strong>LDPlayer 9 (Android 9)</strong>. Không dùng bản <strong>Android 15 của MuMu</strong> vì phiên bản WebView quá cũ sẽ khiến bước xác minh con người bị kẹt luôn ở màn hình trắng.
+            </div>
+
+            <h2 class="article-section-title">Quy trình thực hiện</h2>
+
+            <ol class="guide-steps">
+                <li>
+                    <span class="step-num">1</span>
+                    <span>Đăng nhập tài khoản Google cần săn ưu đãi vào <strong>LDPlayer 9 (Android 9)</strong>, giải nén công cụ rồi chạy script.</span>
+                </li>
+                <li>
+                    <span class="step-num">2</span>
+                    <span>Sau khi terminal nhận diện được thiết bị giả lập, nhập <span class="chip-code">1</span> để chạy <strong>«Chuẩn bị môi trường bằng một cú nhấp»</strong>.</span>
+                </li>
+                <li>
+                    <span class="step-num">3</span>
+                    <span>Trong menu chính, chọn <span class="chip-code">16</span> (Gói miễn phí toàn bộ), hoặc <span class="chip-code">17</span> (Gói an toàn) nếu muốn chắc ăn, hoặc <span class="chip-code">18</span> (Thử chồng hai gói Pro).</span>
+                </li>
+                <li>
+                    <span class="step-num">4</span>
+                    <span>Khi script tự mở trang thanh toán Google Play, <strong>nhất định phải tự mắt kiểm tra kỹ số tiền ghi «Hôm nay» phải là 0 đồng</strong>, đối chiếu cho chắc rồi mới tự tay bấm đăng ký.</span>
+                </li>
+            </ol>
+
+            <h2 class="article-section-title">Các lựa chọn trong Menu</h2>
+
+            <div class="guide-options">
+                <div class="guide-opt">
+                    <div class="guide-opt-head">
+                        <span class="guide-opt-code">Menu 16</span>
+                        <button class="btn-mini" data-copy="16">Copy</button>
+                    </div>
+                    <div class="guide-opt-title">Gói miễn phí toàn bộ</div>
+                    <div class="guide-opt-desc">Quét toàn bộ điều kiện ưu đãi miễn phí ẩn khả dụng.</div>
+                </div>
+                <div class="guide-opt">
+                    <div class="guide-opt-head">
+                        <span class="guide-opt-code">Menu 17</span>
+                        <button class="btn-mini" data-copy="17">Copy</button>
+                    </div>
+                    <div class="guide-opt-title">Gói an toàn</div>
+                    <div class="guide-opt-desc">Ưu tiên chế độ chạy ổn định, chắc ăn hơn.</div>
+                </div>
+                <div class="guide-opt">
+                    <div class="guide-opt-head">
+                        <span class="guide-opt-code">Menu 18</span>
+                        <button class="btn-mini" data-copy="18">Copy</button>
+                    </div>
+                    <div class="guide-opt-title">Thử chồng hai gói Pro</div>
+                    <div class="guide-opt-desc">Kiểm tra khả năng áp dụng chồng hai gói Pro.</div>
+                </div>
+            </div>
+
+            <div class="guide-warn">
+                <strong>CẢNH BÁO AN TOÀN TÀI KHOẢN:</strong> Cách ép gọi giao diện ẩn có thể bị Google vá bất cứ lúc nào. Đừng dùng tài khoản chính đang gắn các tài sản quan trọng để thử — hãy dùng <strong>tài khoản phụ nhàn rỗi</strong> là an toàn nhất.
+            </div>
+
+            <div class="hero-actions">
+                <a href="/" class="btn-link-soft">← Về trang chủ</a>
+                <a href="/verify-antigravity-khong-can-sms/" class="btn-link-primary">Xem mẹo Verify QR không SMS →</a>
+            </div>
+        </article>
+
+        <section>
+            <div class="section-head">
+                <div class="section-title-row">
+                    <span class="section-bar dot-cyan"></span>
+                    <h2>Bài viết khác</h2>
+                </div>
+            </div>
+            <div class="post-grid" style="grid-template-columns: repeat(2, minmax(0, 1fr));">
+                <a href="/skills-antigravity/" class="post-card t-violet">
+                    <div class="post-card-top">
+                        <span class="post-slug">/skills-antigravity</span>
+                        <span class="cmd-badge">20 Lệnh</span>
+                    </div>
+                    <div class="post-title">Tra cứu Lệnh &amp; Skills trên Antigravity</div>
+                    <div class="post-excerpt">Toàn bộ 20 Slash Commands tích hợp sẵn: điều khiển hội thoại, tự động hóa đa tác tử và mở rộng hệ thống.</div>
+                    <div class="post-foot"><span>Mở trang tra cứu</span><span>→</span></div>
+                </a>
+                <a href="/verify-antigravity-khong-can-sms/" class="post-card t-emerald">
+                    <div class="post-card-top">
+                        <span class="post-slug">/verify-antigravity-khong-can-sms</span>
+                        <span class="cmd-badge">Mẹo Verify</span>
+                    </div>
+                    <div class="post-title">Hướng dẫn Verify Antigravity không cần SMS</div>
+                    <div class="post-excerpt">Dùng Google Lens quét mã QR xác minh trực tiếp, không gửi SMS và không cần đăng nhập email trên điện thoại.</div>
+                    <div class="post-foot"><span>Đọc bài viết</span><span>→</span></div>
+                </a>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <span>© <span id="year">2026</span> Đoàn Minh Quân · minhquandev.ggff.net</span>
+            <a href="/">Trang chủ</a>
+        </footer>
+    </main>
+
+    <button class="top-fab" id="topFab" aria-label="Lên đầu trang">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+        <span>Đầu trang</span>
+    </button>
+
+    <div class="toast" id="toast"></div>
+    <script src="/script.js?v=3"></script>
+</body>
+</html>

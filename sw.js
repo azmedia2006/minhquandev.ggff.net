@@ -1,14 +1,20 @@
-const CACHE_NAME = 'antigravity-pwa-v2';
+const CACHE_NAME = 'antigravity-pwa-v3';
 const ASSETS = [
-  './',
-  './index.html',
-  './styles.css?v=2',
-  './script.js?v=2',
-  './manifest.webmanifest',
-  './icon-180.png',
-  './icon-192.png',
-  './icon-512.png',
-  './icon.svg'
+  '/',
+  '/index.html',
+  '/skills-antigravity/',
+  '/skills-antigravity/index.html',
+  '/verify-antigravity-khong-can-sms/',
+  '/verify-antigravity-khong-can-sms/index.html',
+  '/san-goi-google-one-an/',
+  '/san-goi-google-one-an/index.html',
+  '/styles.css?v=3',
+  '/script.js?v=3',
+  '/manifest.webmanifest',
+  '/icon-180.png',
+  '/icon-192.png',
+  '/icon-512.png',
+  '/icon.svg'
 ];
 
 self.addEventListener('install', (event) => {
@@ -58,7 +64,7 @@ self.addEventListener('fetch', (event) => {
         return net;
       })
       .catch(() =>
-        caches.match(event.request).then((cached) => cached || caches.match('./index.html'))
+        caches.match(event.request).then((cached) => cached || caches.match('/index.html'))
       )
   );
 });

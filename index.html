@@ -3,43 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-    <title>Antigravity — Lệnh, Skills &amp; Mẹo thực chiến</title>
-    <meta name="description" content="Tra cứu nhanh toàn bộ 20 Slash Commands &amp; Skills trên Antigravity kèm hướng dẫn Verify không cần SMS và quét ưu đãi Google One.">
+    <title>Minh Quân Dev — Trang giới thiệu &amp; Bài viết | minhquandev.ggff.net</title>
+    <meta name="description" content="Trang giới thiệu của Đoàn Minh Quân (Minh Quân Dev) — Tổng hợp tài liệu Lệnh &amp; Skills Antigravity, mẹo Verify QR không cần SMS và thủ thuật kỹ thuật.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://minhquandev.ggff.net/">
-    <meta property="og:title" content="Antigravity — Lệnh, Skills &amp; Mẹo thực chiến">
-    <meta property="og:description" content="Danh sách đầy đủ 20 lệnh tích hợp sẵn, hướng dẫn Verify QR bằng Google Lens và mẹo quét gói ẩn Google One.">
+    <meta property="og:title" content="Minh Quân Dev — minhquandev.ggff.net">
+    <meta property="og:description" content="Phát triển hệ thống Web, API, Automation &amp; Kho tài liệu Antigravity.">
     <meta name="theme-color" content="#f3f5f9" id="themeColorMeta">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="Antigravity">
-    <link rel="manifest" href="./manifest.webmanifest">
-    <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
-    <link rel="icon" type="image/svg+xml" href="./icon.svg">
-    <link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png">
-    <link rel="stylesheet" href="./styles.css?v=2">
+    <meta name="apple-mobile-web-app-title" content="MinhQuanDev">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+    <link rel="icon" type="image/svg+xml" href="/icon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/icon-180.png">
+    <link rel="stylesheet" href="/styles.css?v=3">
 </head>
 <body>
     <header class="topbar">
         <span class="rainbow-line"></span>
         <div class="topbar-inner">
             <div class="topbar-left">
-                <button class="circle-btn menu-btn" id="menuBtn" aria-label="Mở danh mục">
+                <button class="circle-btn menu-btn" id="menuBtn" aria-label="Mở menu">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
                 </button>
-                <a href="./" class="brand">
-                    <img src="./icon-192.png" alt="Antigravity Logo" class="brand-img">
-                    <span class="brand-text">Antigravity</span>
-                    <span class="brand-pill">skills.md</span>
+                <a href="/" class="brand">
+                    <img src="/icon-192.png" alt="Minh Quân Dev Logo" class="brand-img">
+                    <span class="brand-text">minhquandev</span>
+                    <span class="brand-pill">.ggff.net</span>
                 </a>
             </div>
             <div class="topbar-right">
-                <div class="search-box">
+                <nav class="nav-pills" aria-label="Điều hướng chính">
+                    <a href="/" class="nav-pill active">Trang chủ</a>
+                    <a href="/skills-antigravity/" class="nav-pill">Skills Antigravity</a>
+                    <a href="/verify-antigravity-khong-can-sms/" class="nav-pill">Verify QR</a>
+                    <a href="/san-goi-google-one-an/" class="nav-pill">Google One</a>
+                </nav>
+                <div class="search-box" style="max-width: 240px;">
                     <span class="search-ico">
                         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7.5"/><line x1="20" y1="20" x2="16.4" y2="16.4"/></svg>
                     </span>
-                    <input type="text" id="searchInput" class="search-input" placeholder="Tìm lệnh hoặc mẹo (plan, sms, google one...)" autocomplete="off">
+                    <input type="text" id="searchInput" class="search-input" placeholder="Tìm bài viết..." autocomplete="off">
                     <button class="search-clear" id="clearSearch" aria-label="Xóa tìm kiếm">&times;</button>
                 </div>
                 <button class="pwa-btn hidden" id="installBtn" aria-label="Cài ứng dụng PWA" title="Cài ứng dụng ra màn hình chính">
@@ -59,9 +65,9 @@
     <div class="ios-modal" id="iosModal" aria-hidden="true">
         <div class="ios-modal-head">
             <div class="ios-modal-brand">
-                <img src="./icon-192.png" alt="App Icon">
+                <img src="/icon-192.png" alt="App Icon">
                 <div>
-                    <h3>Cài Antigravity lên màn hình chính</h3>
+                    <h3>Cài Minh Quân Dev lên màn hình chính</h3>
                     <p>Mở toàn màn hình và tra cứu ngoại tuyến</p>
                 </div>
             </div>
@@ -77,923 +83,149 @@
         <button class="btn-primary-pill" id="doneIosModal" style="width:100%">Đã hiểu</button>
     </div>
 
-    <div class="shell">
-        <aside class="sidebar" id="sidebar">
-            <div class="sidebar-head-mobile">
-                <span class="sidebar-head-brand">
-                    <img src="./icon-192.png" alt="Logo" class="brand-img" style="width:28px;height:28px">
-                    <span>Antigravity</span>
-                </span>
-                <button class="circle-btn" id="closeMenuBtn" aria-label="Đóng danh mục" style="width:34px;height:34px">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-                </button>
-            </div>
+    <aside class="sidebar" id="sidebar" style="display:none" aria-label="Menu di động">
+        <div class="sidebar-head-mobile">
+            <span class="sidebar-head-brand">
+                <img src="/icon-192.png" alt="Logo" class="brand-img" style="width:28px;height:28px">
+                <span>minhquandev</span>
+            </span>
+            <button class="circle-btn" id="closeMenuBtn" aria-label="Đóng menu" style="width:34px;height:34px">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+        </div>
+        <div class="side-group">
+            <div class="side-title">Chuyên mục</div>
+            <ul class="side-list">
+                <li><a href="/" class="side-link"><span class="side-link-left"><span class="token-dot dot-blue"></span><span>Trang chủ</span></span></a></li>
+                <li><a href="/skills-antigravity/" class="side-link"><span class="side-link-left"><span class="token-dot dot-violet"></span><span>Skills Antigravity (20)</span></span></a></li>
+                <li><a href="/verify-antigravity-khong-can-sms/" class="side-link"><span class="side-link-left"><span class="token-dot dot-emerald"></span><span>Verify QR (No SMS)</span></span></a></li>
+                <li><a href="/san-goi-google-one-an/" class="side-link"><span class="side-link-left"><span class="token-dot dot-rose"></span><span>Google One 400GB/5TB</span></span></a></li>
+            </ul>
+        </div>
+    </aside>
+    <style>@media (max-width: 1024px) { #sidebar { display: block !important; } }</style>
 
-            <div class="side-group">
-                <div class="side-title">Danh mục</div>
-                <ul class="side-list">
-                    <li>
-                        <button class="side-btn active" data-filter="all">
-                            <span>Tất cả mục</span>
-                            <span class="side-count">22</span>
-                        </button>
-                    </li>
-                    <li>
-                        <button class="side-btn" data-filter="control">
-                            <span>Điều khiển &amp; Kế hoạch</span>
-                            <span class="side-count">5</span>
-                        </button>
-                    </li>
-                    <li>
-                        <button class="side-btn" data-filter="agent">
-                            <span>Tự động &amp; Multi-Agent</span>
-                            <span class="side-count">7</span>
-                        </button>
-                    </li>
-                    <li>
-                        <button class="side-btn" data-filter="system">
-                            <span>Hệ thống &amp; Mở rộng</span>
-                            <span class="side-count">8</span>
-                        </button>
-                    </li>
-                    <li>
-                        <button class="side-btn" data-filter="guides">
-                            <span>Mẹo &amp; Hướng dẫn</span>
-                            <span class="side-count">2</span>
-                        </button>
-                    </li>
-                </ul>
+    <main class="page-shell">
+        <section class="hero">
+            <div class="hero-code-bar">
+                <span class="code-dots"><span></span><span></span><span></span></span>
+                <span class="hero-path">minhquandev.ggff.net / <b>intro &amp; articles</b></span>
             </div>
+            <h1>Đoàn Minh Quân — <span class="hero-rainbow-word">Minh Quân Dev</span></h1>
+            <p>
+                Phát triển hệ thống Web, Backend API, công cụ Automation và lưu trữ các bài viết hướng dẫn thực chiến về Antigravity, Skills cùng những mẹo kỹ thuật hữu ích.
+            </p>
+            <div class="hero-actions">
+                <a href="/skills-antigravity/" class="btn-link-primary">Mở trang Skills Antigravity (20 lệnh) →</a>
+                <a href="/verify-antigravity-khong-can-sms/" class="btn-link-soft">Verify không cần SMS</a>
+                <a href="/san-goi-google-one-an/" class="btn-link-soft">Mẹo Google One ẩn</a>
+            </div>
+        </section>
 
-            <div class="side-group">
-                <div class="side-title">
-                    <span class="token-dot dot-cyan"></span>
-                    <span>Điều khiển &amp; Kế hoạch</span>
+        <section class="section-block" data-section="posts" style="margin-bottom:0;">
+            <div class="section-head">
+                <div class="section-title-row">
+                    <span class="section-bar dot-violet"></span>
+                    <h2>Bài viết &amp; Tài nguyên</h2>
                 </div>
-                <ul class="side-list">
-                        <li>
-                            <a href="#cmd-btw" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-cyan"></span>
-                                    <span>/btw</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#cmd-compact" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-emerald"></span>
-                                    <span>/compact</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#cmd-plan" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-blue"></span>
-                                    <span>/plan</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#cmd-grill-me" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-rose"></span>
-                                    <span>/grill-me</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#cmd-learn" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-amber"></span>
-                                    <span>/learn</span>
-                                </span>
-                            </a>
-                        </li>
-                </ul>
+                <p>Chọn một bài viết bên dưới để chuyển sang trang nội dung chi tiết. Hiển thị <strong id="visibleCount">3</strong>/3 bài viết.</p>
             </div>
 
-            <div class="side-group">
-                <div class="side-title">
-                    <span class="token-dot dot-orange"></span>
-                    <span>Tự động &amp; Multi-Agent</span>
-                </div>
-                <ul class="side-list">
-                        <li>
-                            <a href="#cmd-goal" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-emerald"></span>
-                                    <span>/goal</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#cmd-browser" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-cyan"></span>
-                                    <span>/browser</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#cmd-schedule" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-amber"></span>
-                                    <span>/schedule</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#cmd-automation" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-blue"></span>
-                                    <span>/automation</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#cmd-teamwork" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-violet"></span>
-                                    <span>/teamwork</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#cmd-boost" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-orange"></span>
-                                    <span>/boost</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#cmd-swarm" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-rose"></span>
-                                    <span>/swarm</span>
-                                </span>
-                            </a>
-                        </li>
-                </ul>
-            </div>
-
-            <div class="side-group">
-                <div class="side-title">
-                    <span class="token-dot dot-violet"></span>
-                    <span>Hệ thống &amp; Mở rộng</span>
-                </div>
-                <ul class="side-list">
-                        <li>
-                            <a href="#cmd-antigravity-guide" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-blue"></span>
-                                    <span>/antigravity-guide</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#cmd-agy-customizations" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-violet"></span>
-                                    <span>/agy-customizations</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#cmd-generative_ui" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-rose"></span>
-                                    <span>/generative_ui</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#cmd-mcp-app-development" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-orange"></span>
-                                    <span>/mcp-app-development</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#cmd-plugin" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-emerald"></span>
-                                    <span>/plugin</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#cmd-run-workflow" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-cyan"></span>
-                                    <span>/run-workflow</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#cmd-migrate-agent-settings" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-amber"></span>
-                                    <span>/migrate-agent-settings</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#cmd-migrate-workflows" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-violet"></span>
-                                    <span>/migrate-workflows</span>
-                                </span>
-                            </a>
-                        </li>
-                </ul>
-            </div>
-
-            <div class="side-group">
-                <div class="side-title">
-                    <span class="token-dot dot-emerald"></span>
-                    <span>Mẹo &amp; Hướng dẫn</span>
-                </div>
-                <ul class="side-list">
-                        <li>
-                            <a href="#guide-verify-qr" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-emerald"></span>
-                                    <span>Verify QR (No SMS)</span>
-                                </span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#guide-google-one" class="side-link">
-                                <span class="side-link-left">
-                                    <span class="token-dot dot-rose"></span>
-                                    <span>Google One 400GB/5TB</span>
-                                </span>
-                            </a>
-                        </li>
-                </ul>
-            </div>
-        </aside>
-
-        <main class="content">
-            <section class="hero">
-                <div class="hero-code-bar">
-                    <span class="code-dots"><span></span><span></span><span></span></span>
-                    <span class="hero-path">antigravity / <b>skills &amp; guides</b> · pwa</span>
-                </div>
-                <h1>Tra cứu <span class="hero-rainbow-word">Lệnh, Skills &amp; Mẹo</span> Antigravity</h1>
-                <p>Danh sách đầy đủ 20 lệnh tích hợp sẵn cùng hướng dẫn Verify Antigravity không cần SMS bằng Google Lens và quy trình quét ưu đãi ẩn Google One (AI Plus 400GB / AI Pro 5TB).</p>
-                <div class="hero-bar">
-                    <div class="pill-scroll">
-                        <button class="filter-pill active" data-filter="all">Tất cả (22)</button>
-                        <button class="filter-pill" data-filter="control">
-                            <span class="token-dot dot-cyan"></span>
-                            <span>Điều khiển &amp; Kế hoạch</span>
-                        </button>
-                        <button class="filter-pill" data-filter="agent">
-                            <span class="token-dot dot-orange"></span>
-                            <span>Tự động &amp; Multi-Agent</span>
-                        </button>
-                        <button class="filter-pill" data-filter="system">
-                            <span class="token-dot dot-violet"></span>
-                            <span>Hệ thống &amp; Mở rộng</span>
-                        </button>
-                        <button class="filter-pill" data-filter="guides">
-                            <span class="token-dot dot-emerald"></span>
-                            <span>Mẹo &amp; Hướng dẫn</span>
-                        </button>
+            <div class="post-grid">
+                <a
+                    href="/skills-antigravity/"
+                    class="post-card t-violet"
+                    data-search="skills antigravity 20 lệnh slash commands btw compact plan grill-me learn goal browser schedule automation teamwork boost swarm"
+                >
+                    <div class="post-card-top">
+                        <span class="post-slug">/skills-antigravity</span>
+                        <span class="cmd-badge">20 Lệnh</span>
                     </div>
-                    <div class="stat-pill">Hiển thị <strong id="visibleCount">22</strong>/22</div>
-                </div>
-            </section>
-
-            <section class="section-block" data-section="control">
-                <div class="section-head">
-                    <div class="section-title-row">
-                        <span class="section-bar dot-cyan"></span>
-                        <h2>Điều khiển &amp; Kế hoạch</h2>
+                    <div class="post-title">Tra cứu Lệnh &amp; Skills trên Antigravity</div>
+                    <div class="post-excerpt">
+                        Danh sách đầy đủ 20 lệnh tích hợp sẵn giúp điều khiển hội thoại, chạy tự động hóa đa tác tử và mở rộng hệ thống kèm nút copy mẫu câu nhanh.
                     </div>
-                    <p>Quản lý luồng hội thoại, nén ngữ cảnh, chốt phương án và lưu kinh nghiệm thành quy tắc tái sử dụng.</p>
-                </div>
-                <div class="card-grid">
-                    <article
-                        class="cmd-card t-cyan"
-                        id="cmd-btw"
-                        data-group="control"
-                        data-search="btw hội thoại hỏi nhanh câu phụ bên lề không làm gián đoạn luồng chat chính. dùng khi agent đang xử lý tác vụ dài hoặc bạn đang đi sâu vào một chủ đề nhưng cần tra nhanh thông tin phụ. câu hỏi chạy tách biệt, không làm loãng ngữ cảnh chính. /btw cú pháp regex kiểm tra định dạng email trong php là gì?"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/btw</span>
-                                <span class="cmd-badge">Hội thoại</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/btw">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Hỏi nhanh câu phụ bên lề không làm gián đoạn luồng chat chính.</div>
-                        <div class="cmd-detail">Dùng khi Agent đang xử lý tác vụ dài hoặc bạn đang đi sâu vào một chủ đề nhưng cần tra nhanh thông tin phụ. Câu hỏi chạy tách biệt, không làm loãng ngữ cảnh chính.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/btw</span> <span class="syn-arg">cú pháp regex kiểm tra định dạng email trong PHP là gì?</span></code>
-                            <button class="btn-mini" data-copy="/btw cú pháp regex kiểm tra định dạng email trong PHP là gì?">Mẫu</button>
-                        </div>
-                    </article>
-                    <article
-                        class="cmd-card t-emerald"
-                        id="cmd-compact"
-                        data-group="control"
-                        data-search="compact ngữ cảnh nén lịch sử hội thoại để giải phóng bộ nhớ ngữ cảnh. tự động tóm tắt toàn bộ trao đổi cũ thành bản cô đọng, giúp giảm tiêu thụ token, hạn chế việc agent quên chỉ dẫn đầu phiên và tăng tốc độ phản hồi. /compact"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/compact</span>
-                                <span class="cmd-badge">Ngữ cảnh</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/compact">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Nén lịch sử hội thoại để giải phóng bộ nhớ ngữ cảnh.</div>
-                        <div class="cmd-detail">Tự động tóm tắt toàn bộ trao đổi cũ thành bản cô đọng, giúp giảm tiêu thụ token, hạn chế việc Agent quên chỉ dẫn đầu phiên và tăng tốc độ phản hồi.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/compact</span></code>
-                            <button class="btn-mini" data-copy="/compact">Mẫu</button>
-                        </div>
-                    </article>
-                    <article
-                        class="cmd-card t-blue"
-                        id="cmd-plan"
-                        data-group="control"
-                        data-search="plan lập kế hoạch lập kế hoạch chi tiết từng bước trước khi thực thi tác vụ. yêu cầu agent phân tích cấu trúc dự án, liệt kê danh sách file sẽ tạo/sửa và lộ trình triển khai để bạn xem xét, duyệt trước khi viết bất kỳ dòng code nào. /plan xây dựng hệ thống đăng nhập jwt kèm phân quyền người dùng"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/plan</span>
-                                <span class="cmd-badge">Lập kế hoạch</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/plan">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Lập kế hoạch chi tiết từng bước trước khi thực thi tác vụ.</div>
-                        <div class="cmd-detail">Yêu cầu Agent phân tích cấu trúc dự án, liệt kê danh sách file sẽ tạo/sửa và lộ trình triển khai để bạn xem xét, duyệt trước khi viết bất kỳ dòng code nào.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/plan</span> <span class="syn-arg">xây dựng hệ thống đăng nhập JWT kèm phân quyền người dùng</span></code>
-                            <button class="btn-mini" data-copy="/plan xây dựng hệ thống đăng nhập JWT kèm phân quyền người dùng">Mẫu</button>
-                        </div>
-                    </article>
-                    <article
-                        class="cmd-card t-rose"
-                        id="cmd-grill-me"
-                        data-group="control"
-                        data-search="grill-me phỏng vấn agent đóng vai người phỏng vấn để hỏi ngược lại bạn và chốt phương án. thay vì tự suy đoán yêu cầu mơ hồ, agent sẽ đặt các câu hỏi chuyên sâu về logic nghiệp vụ, ngoại lệ và giới hạn kỹ thuật nhằm thống nhất bản thiết kế chuẩn nhất. /grill-me mình muốn làm web đồng bộ lịch học từ api về giao diện riêng"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/grill-me</span>
-                                <span class="cmd-badge">Phỏng vấn</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/grill-me">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Agent đóng vai người phỏng vấn để hỏi ngược lại bạn và chốt phương án.</div>
-                        <div class="cmd-detail">Thay vì tự suy đoán yêu cầu mơ hồ, Agent sẽ đặt các câu hỏi chuyên sâu về logic nghiệp vụ, ngoại lệ và giới hạn kỹ thuật nhằm thống nhất bản thiết kế chuẩn nhất.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/grill-me</span> <span class="syn-arg">mình muốn làm web đồng bộ lịch học từ API về giao diện riêng</span></code>
-                            <button class="btn-mini" data-copy="/grill-me mình muốn làm web đồng bộ lịch học từ API về giao diện riêng">Mẫu</button>
-                        </div>
-                    </article>
-                    <article
-                        class="cmd-card t-amber"
-                        id="cmd-learn"
-                        data-group="control"
-                        data-search="learn tự học rút kinh nghiệm từ lần làm tốt hoặc lỗi vừa sửa để lưu thành skill/rule. agent nhìn lại những chỉnh sửa gần nhất trong phiên làm việc, tự động trích xuất thành quy tắc chuẩn (rule) hoặc kỹ năng (skill) lưu lại để áp dụng cho các lần sau. /learn ghi nhớ quy chuẩn code php 1 file duy nhất và không viết comment"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/learn</span>
-                                <span class="cmd-badge">Tự học</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/learn">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Rút kinh nghiệm từ lần làm tốt hoặc lỗi vừa sửa để lưu thành Skill/Rule.</div>
-                        <div class="cmd-detail">Agent nhìn lại những chỉnh sửa gần nhất trong phiên làm việc, tự động trích xuất thành quy tắc chuẩn (rule) hoặc kỹ năng (skill) lưu lại để áp dụng cho các lần sau.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/learn</span> <span class="syn-arg">ghi nhớ quy chuẩn code PHP 1 file duy nhất và không viết comment</span></code>
-                            <button class="btn-mini" data-copy="/learn ghi nhớ quy chuẩn code PHP 1 file duy nhất và không viết comment">Mẫu</button>
-                        </div>
-                    </article>
-                </div>
-            </section>
-
-            <section class="section-block" data-section="agent">
-                <div class="section-head">
-                    <div class="section-title-row">
-                        <span class="section-bar dot-orange"></span>
-                        <h2>Tự động &amp; Multi-Agent</h2>
+                    <div class="post-foot">
+                        <span>Mở trang tra cứu</span>
+                        <span>→</span>
                     </div>
-                    <p>Giao mục tiêu tự chạy, hẹn giờ chạy ngầm, thao tác trình duyệt và điều phối nhiều Agent song song.</p>
-                </div>
-                <div class="card-grid">
-                    <article
-                        class="cmd-card t-emerald"
-                        id="cmd-goal"
-                        data-group="agent"
-                        data-search="goal tự chủ chạy liên tục cho đến khi hoàn thành trọn vẹn mục tiêu được giao. bạn chỉ cần đưa ra đích đến cuối cùng. agent sẽ tự lặp chu trình viết code, chạy lệnh kiểm tra, đọc log lỗi và tự sửa cho đến khi đạt chuẩn mới dừng. /goal xử lý toàn bộ lỗi unit test trong thư mục tests/ đến khi pass 100%"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/goal</span>
-                                <span class="cmd-badge">Tự chủ</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/goal">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Chạy liên tục cho đến khi hoàn thành trọn vẹn mục tiêu được giao.</div>
-                        <div class="cmd-detail">Bạn chỉ cần đưa ra đích đến cuối cùng. Agent sẽ tự lặp chu trình viết code, chạy lệnh kiểm tra, đọc log lỗi và tự sửa cho đến khi đạt chuẩn mới dừng.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/goal</span> <span class="syn-arg">xử lý toàn bộ lỗi unit test trong thư mục tests/ đến khi pass 100%</span></code>
-                            <button class="btn-mini" data-copy="/goal xử lý toàn bộ lỗi unit test trong thư mục tests/ đến khi pass 100%">Mẫu</button>
-                        </div>
-                    </article>
-                    <article
-                        class="cmd-card t-cyan"
-                        id="cmd-browser"
-                        data-group="agent"
-                        data-search="browser trình duyệt gọi browser agent chuyên thực thi các tác vụ trực tiếp trên trình duyệt web. cho phép agent mở trang web thật, thao tác click, điền biểu mẫu, kiểm tra giao diện mobile/pc, đọc console/network hoặc thu thập dữ liệu web. /browser mở http://localhost:8080, đăng nhập thử và chụp lỗi console nếu có"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/browser</span>
-                                <span class="cmd-badge">Trình duyệt</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/browser">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Gọi Browser Agent chuyên thực thi các tác vụ trực tiếp trên trình duyệt web.</div>
-                        <div class="cmd-detail">Cho phép Agent mở trang web thật, thao tác click, điền biểu mẫu, kiểm tra giao diện mobile/PC, đọc Console/Network hoặc thu thập dữ liệu web.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/browser</span> <span class="syn-arg">mở http://localhost:8080, đăng nhập thử và chụp lỗi console nếu có</span></code>
-                            <button class="btn-mini" data-copy="/browser mở http://localhost:8080, đăng nhập thử và chụp lỗi console nếu có">Mẫu</button>
-                        </div>
-                    </article>
-                    <article
-                        class="cmd-card t-amber"
-                        id="cmd-schedule"
-                        data-group="agent"
-                        data-search="schedule lịch trình hẹn giờ chạy một chỉ thị theo lịch lặp lại định kỳ hoặc chạy một lần. hoạt động như bộ hẹn giờ thông minh (timer/cron), giúp agent tự kích hoạt tác vụ đúng khung giờ bạn cài đặt mà không cần thao tác thủ công. /schedule lúc 08:00 hàng ngày kiểm tra log lỗi server và tóm tắt nguyên nhân"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/schedule</span>
-                                <span class="cmd-badge">Lịch trình</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/schedule">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Hẹn giờ chạy một chỉ thị theo lịch lặp lại định kỳ hoặc chạy một lần.</div>
-                        <div class="cmd-detail">Hoạt động như bộ hẹn giờ thông minh (timer/cron), giúp Agent tự kích hoạt tác vụ đúng khung giờ bạn cài đặt mà không cần thao tác thủ công.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/schedule</span> <span class="syn-arg">lúc 08:00 hàng ngày kiểm tra log lỗi server và tóm tắt nguyên nhân</span></code>
-                            <button class="btn-mini" data-copy="/schedule lúc 08:00 hàng ngày kiểm tra log lỗi server và tóm tắt nguyên nhân">Mẫu</button>
-                        </div>
-                    </article>
-                    <article
-                        class="cmd-card t-blue"
-                        id="cmd-automation"
-                        data-group="agent"
-                        data-search="automation chạy ngầm hướng dẫn tương tác từng bước để thiết kế tác vụ tự động hóa chạy ngầm. dẫn dắt bạn từ khâu lên kịch bản, thiết lập điều kiện kích hoạt, phân quyền công cụ đến khi hoàn thiện một luồng tự động chạy nền ổn định. /automation"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/automation</span>
-                                <span class="cmd-badge">Chạy ngầm</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/automation">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Hướng dẫn tương tác từng bước để thiết kế tác vụ tự động hóa chạy ngầm.</div>
-                        <div class="cmd-detail">Dẫn dắt bạn từ khâu lên kịch bản, thiết lập điều kiện kích hoạt, phân quyền công cụ đến khi hoàn thiện một luồng tự động chạy nền ổn định.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/automation</span></code>
-                            <button class="btn-mini" data-copy="/automation">Mẫu</button>
-                        </div>
-                    </article>
-                    <article
-                        class="cmd-card t-violet"
-                        id="cmd-teamwork"
-                        data-group="agent"
-                        data-search="teamwork multi-agent gọi một đội ngũ nhiều agent phối hợp tự chủ xử lý dự án quy mô lớn. chia nhỏ bài toán phức tạp cho nhiều agent đóng vai trò chuyên biệt (phân tích, lập trình, kiểm thử, review) tự trao đổi và ghép kết quả. /teamwork tái cấu trúc toàn bộ module quản lý đơn hàng và viết tài liệu api"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/teamwork</span>
-                                <span class="cmd-badge">Multi-Agent</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/teamwork">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Gọi một đội ngũ nhiều Agent phối hợp tự chủ xử lý dự án quy mô lớn.</div>
-                        <div class="cmd-detail">Chia nhỏ bài toán phức tạp cho nhiều Agent đóng vai trò chuyên biệt (phân tích, lập trình, kiểm thử, review) tự trao đổi và ghép kết quả.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/teamwork</span> <span class="syn-arg">tái cấu trúc toàn bộ module quản lý đơn hàng và viết tài liệu API</span></code>
-                            <button class="btn-mini" data-copy="/teamwork tái cấu trúc toàn bộ module quản lý đơn hàng và viết tài liệu API">Mẫu</button>
-                        </div>
-                    </article>
-                    <article
-                        class="cmd-card t-orange"
-                        id="cmd-boost"
-                        data-group="agent"
-                        data-search="boost điều phối kích hoạt bộ điều phối đa tác tử boost cho các tác vụ phức tạp. sử dụng cơ chế boost orchestrator tăng cường năng lực suy luận sâu, lập luận đa bước và điều phối công cụ chính xác cho các bài toán kỹ thuật khó. /boost tìm điểm nghẽn và tối ưu câu truy vấn sql đang mất hơn 4 giây"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/boost</span>
-                                <span class="cmd-badge">Điều phối</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/boost">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Kích hoạt bộ điều phối đa tác tử Boost cho các tác vụ phức tạp.</div>
-                        <div class="cmd-detail">Sử dụng cơ chế Boost Orchestrator tăng cường năng lực suy luận sâu, lập luận đa bước và điều phối công cụ chính xác cho các bài toán kỹ thuật khó.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/boost</span> <span class="syn-arg">tìm điểm nghẽn và tối ưu câu truy vấn SQL đang mất hơn 4 giây</span></code>
-                            <button class="btn-mini" data-copy="/boost tìm điểm nghẽn và tối ưu câu truy vấn SQL đang mất hơn 4 giây">Mẫu</button>
-                        </div>
-                    </article>
-                    <article
-                        class="cmd-card t-rose"
-                        id="cmd-swarm"
-                        data-group="agent"
-                        data-search="swarm preview · tốn quota chạy nhiều agent làm việc song song cùng lúc trên một tác vụ duy nhất. cơ chế bầy đàn đẩy tốc độ xử lý lên tối đa bằng cách phân tách công việc chạy đồng thời trên nhiều luồng agent. lưu ý: tính năng thử nghiệm và tiêu thụ rất nhiều hạn mức (quota). /swarm chuyển đổi đồng loạt 25 file giao diện cũ sang cấu trúc mới"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/swarm</span>
-                                <span class="cmd-badge warn">Preview · Tốn Quota</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/swarm">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Chạy nhiều Agent làm việc song song cùng lúc trên một tác vụ duy nhất.</div>
-                        <div class="cmd-detail">Cơ chế bầy đàn đẩy tốc độ xử lý lên tối đa bằng cách phân tách công việc chạy đồng thời trên nhiều luồng Agent. Lưu ý: Tính năng thử nghiệm và tiêu thụ rất nhiều hạn mức (quota).</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/swarm</span> <span class="syn-arg">chuyển đổi đồng loạt 25 file giao diện cũ sang cấu trúc mới</span></code>
-                            <button class="btn-mini" data-copy="/swarm chuyển đổi đồng loạt 25 file giao diện cũ sang cấu trúc mới">Mẫu</button>
-                        </div>
-                    </article>
-                </div>
-            </section>
+                </a>
 
-            <section class="section-block" data-section="system">
-                <div class="section-head">
-                    <div class="section-title-row">
-                        <span class="section-bar dot-violet"></span>
-                        <h2>Hệ thống &amp; Mở rộng</h2>
+                <a
+                    href="/verify-antigravity-khong-can-sms/"
+                    class="post-card t-emerald"
+                    data-search="verify antigravity không cần sms google lens quét mã qr xác minh trực tiếp không dùng zalo email"
+                >
+                    <div class="post-card-top">
+                        <span class="post-slug">/verify-antigravity-khong-can-sms</span>
+                        <span class="cmd-badge">Mẹo Verify</span>
                     </div>
-                    <p>Tra cứu tài liệu gốc, tùy biến giao diện, phát triển MCP App, quản lý Plugin và nâng cấp cấu hình cũ.</p>
-                </div>
-                <div class="card-grid">
-                    <article
-                        class="cmd-card t-blue"
-                        id="cmd-antigravity-guide"
-                        data-group="system"
-                        data-search="antigravity-guide tài liệu cung cấp tài liệu hướng dẫn tổng quan, tra cứu nhanh và sơ đồ tính năng. mở nhanh bản đồ hệ thống (sitemap) và hướng dẫn sử dụng chuẩn của google antigravity ngay trong phiên làm việc khi bạn cần tra cứu tính năng. /antigravity-guide"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/antigravity-guide</span>
-                                <span class="cmd-badge">Tài liệu</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/antigravity-guide">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Cung cấp tài liệu hướng dẫn tổng quan, tra cứu nhanh và sơ đồ tính năng.</div>
-                        <div class="cmd-detail">Mở nhanh bản đồ hệ thống (sitemap) và hướng dẫn sử dụng chuẩn của Google Antigravity ngay trong phiên làm việc khi bạn cần tra cứu tính năng.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/antigravity-guide</span></code>
-                            <button class="btn-mini" data-copy="/antigravity-guide">Mẫu</button>
-                        </div>
-                    </article>
-                    <article
-                        class="cmd-card t-violet"
-                        id="cmd-agy-customizations"
-                        data-group="system"
-                        data-search="agy-customizations tùy biến tài liệu tham khảo đầy đủ về cách tùy biến google antigravity. hướng dẫn thiết lập sâu các quy tắc (rules), hành vi agent, cấu trúc thư mục cấu hình toàn cục và workspace theo thói quen làm việc riêng. /agy-customizations"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/agy-customizations</span>
-                                <span class="cmd-badge">Tùy biến</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/agy-customizations">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Tài liệu tham khảo đầy đủ về cách tùy biến Google Antigravity.</div>
-                        <div class="cmd-detail">Hướng dẫn thiết lập sâu các quy tắc (rules), hành vi Agent, cấu trúc thư mục cấu hình toàn cục và workspace theo thói quen làm việc riêng.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/agy-customizations</span></code>
-                            <button class="btn-mini" data-copy="/agy-customizations">Mẫu</button>
-                        </div>
-                    </article>
-                    <article
-                        class="cmd-card t-rose"
-                        id="cmd-generative_ui"
-                        data-group="system"
-                        data-search="generative_ui ui widget hướng dẫn render widget html tương tác trực tiếp trong khung chat. chỉ dẫn kỹ thuật giúp agent xuất ra các thành phần giao diện tương tác (biểu đồ, bảng lọc, form trực quan) hiển thị trực tiếp thay vì chỉ trả về văn bản thuần. /generative_ui"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/generative_ui</span>
-                                <span class="cmd-badge">UI Widget</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/generative_ui">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Hướng dẫn render widget HTML tương tác trực tiếp trong khung chat.</div>
-                        <div class="cmd-detail">Chỉ dẫn kỹ thuật giúp Agent xuất ra các thành phần giao diện tương tác (biểu đồ, bảng lọc, form trực quan) hiển thị trực tiếp thay vì chỉ trả về văn bản thuần.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/generative_ui</span></code>
-                            <button class="btn-mini" data-copy="/generative_ui">Mẫu</button>
-                        </div>
-                    </article>
-                    <article
-                        class="cmd-card t-orange"
-                        id="cmd-mcp-app-development"
-                        data-group="system"
-                        data-search="mcp-app-development mcp server xây dựng, đóng gói và gỡ lỗi các ứng dụng mcp cho antigravity. cung cấp quy chuẩn phát triển mcp server (model context protocol) giúp kết nối antigravity với cơ sở dữ liệu nội bộ, api riêng hoặc công cụ bên ngoài. /mcp-app-development"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/mcp-app-development</span>
-                                <span class="cmd-badge">MCP Server</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/mcp-app-development">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Xây dựng, đóng gói và gỡ lỗi các ứng dụng MCP cho Antigravity.</div>
-                        <div class="cmd-detail">Cung cấp quy chuẩn phát triển MCP Server (Model Context Protocol) giúp kết nối Antigravity với cơ sở dữ liệu nội bộ, API riêng hoặc công cụ bên ngoài.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/mcp-app-development</span></code>
-                            <button class="btn-mini" data-copy="/mcp-app-development">Mẫu</button>
-                        </div>
-                    </article>
-                    <article
-                        class="cmd-card t-emerald"
-                        id="cmd-plugin"
-                        data-group="system"
-                        data-search="plugin đóng gói cách tạo và quản lý plugin — gói gom skills, agents và rules theo namespace. giúp tổ chức các thành phần mở rộng thành từng gói plugin gọn gàng, tách biệt không gian tên (namespace), dễ dàng bật/tắt, bảo trì hoặc chia sẻ cho nhóm. /plugin"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/plugin</span>
-                                <span class="cmd-badge">Đóng gói</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/plugin">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Cách tạo và quản lý Plugin — gói gom Skills, Agents và Rules theo namespace.</div>
-                        <div class="cmd-detail">Giúp tổ chức các thành phần mở rộng thành từng gói Plugin gọn gàng, tách biệt không gian tên (namespace), dễ dàng bật/tắt, bảo trì hoặc chia sẻ cho nhóm.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/plugin</span></code>
-                            <button class="btn-mini" data-copy="/plugin">Mẫu</button>
-                        </div>
-                    </article>
-                    <article
-                        class="cmd-card t-cyan"
-                        id="cmd-run-workflow"
-                        data-group="system"
-                        data-search="run-workflow script hướng dẫn viết và thực thi script workflow động bằng công cụ run_workflow. hỗ trợ xây dựng các kịch bản thực thi theo chuỗi bước có logic điều kiện, truyền biến giữa các bước và tự động hóa quy trình lặp lại. /run-workflow"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/run-workflow</span>
-                                <span class="cmd-badge">Script</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/run-workflow">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Hướng dẫn viết và thực thi script workflow động bằng công cụ run_workflow.</div>
-                        <div class="cmd-detail">Hỗ trợ xây dựng các kịch bản thực thi theo chuỗi bước có logic điều kiện, truyền biến giữa các bước và tự động hóa quy trình lặp lại.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/run-workflow</span></code>
-                            <button class="btn-mini" data-copy="/run-workflow">Mẫu</button>
-                        </div>
-                    </article>
-                    <article
-                        class="cmd-card t-amber"
-                        id="cmd-migrate-agent-settings"
-                        data-group="system"
-                        data-search="migrate-agent-settings chuyển đổi di cư toàn bộ cấu hình mcp servers, skills, slash commands và subagents. tự động đọc và nhập cấu hình từ môi trường hoặc công cụ cũ sang cấu trúc thiết lập chuẩn của antigravity mà không cần cài lại thủ công từng mục. /migrate-agent-settings"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/migrate-agent-settings</span>
-                                <span class="cmd-badge">Chuyển đổi</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/migrate-agent-settings">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Di cư toàn bộ cấu hình MCP servers, skills, slash commands và subagents.</div>
-                        <div class="cmd-detail">Tự động đọc và nhập cấu hình từ môi trường hoặc công cụ cũ sang cấu trúc thiết lập chuẩn của Antigravity mà không cần cài lại thủ công từng mục.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/migrate-agent-settings</span></code>
-                            <button class="btn-mini" data-copy="/migrate-agent-settings">Mẫu</button>
-                        </div>
-                    </article>
-                    <article
-                        class="cmd-card t-violet"
-                        id="cmd-migrate-workflows"
-                        data-group="system"
-                        data-search="migrate-workflows nâng cấp tự động nâng cấp các workflow kiểu cũ sang chuẩn skills hiện đại. quét toàn bộ workflow cũ ở cấp global và workspace, tự động chuyển đổi sang định dạng thư mục skill.md mới nhất của hệ thống. /migrate-workflows"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">/migrate-workflows</span>
-                                <span class="cmd-badge">Nâng cấp</span>
-                            </div>
-                            <button class="btn-pill" data-copy="/migrate-workflows">
-                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="3"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span>Copy</span>
-                            </button>
-                        </div>
-                        <div class="cmd-short">Tự động nâng cấp các workflow kiểu cũ sang chuẩn Skills hiện đại.</div>
-                        <div class="cmd-detail">Quét toàn bộ workflow cũ ở cấp Global và Workspace, tự động chuyển đổi sang định dạng thư mục SKILL.md mới nhất của hệ thống.</div>
-                        <div class="usage-wrap">
-                            <code class="usage-text"><span class="syn-prompt">$</span><span class="syn-cmd">/migrate-workflows</span></code>
-                            <button class="btn-mini" data-copy="/migrate-workflows">Mẫu</button>
-                        </div>
-                    </article>
-                </div>
-            </section>
-
-            <section class="section-block" data-section="guides">
-                <div class="section-head">
-                    <div class="section-title-row">
-                        <span class="section-bar dot-emerald"></span>
-                        <h2>Mẹo &amp; Hướng dẫn thực chiến</h2>
+                    <div class="post-title">Hướng dẫn Verify Antigravity không cần SMS</div>
+                    <div class="post-excerpt">
+                        Cách dùng Google Lens quét mã QR để xác minh trực tiếp khi gặp yêu cầu SMS Verify, không cần gửi tin nhắn hay đăng nhập email trên điện thoại.
                     </div>
-                    <p>Tổng hợp mẹo vượt bước SMS Verify khi đăng nhập Antigravity và quy trình quét gói ưu đãi ẩn trên backend Google One.</p>
-                </div>
-                <div class="guide-grid">
-                    <article
-                        class="guide-card t-emerald"
-                        id="guide-verify-qr"
-                        data-group="guides"
-                        data-search="verify antigravity không cần sms google lens quét mã qr xác minh trực tiếp không dùng zalo bên thứ ba email"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">#verify-no-sms</span>
-                                <span class="cmd-badge">Mẹo Verify · Google Lens</span>
-                            </div>
-                        </div>
-                        <div class="guide-title">Hướng dẫn Verify Antigravity không cần SMS</div>
-                        <p class="guide-lead">
-                            Khi gặp yêu cầu <strong>SMS Verify</strong> lúc đăng nhập Antigravity, đừng vội gửi SMS. Hãy thử dùng <strong>Google Lens</strong> quét mã QR để thực hiện xác minh trực tiếp.
-                        </p>
-                        <ol class="guide-steps">
-                            <li>
-                                <span class="step-num">1</span>
-                                <span><strong>Chỉ sử dụng Google Lens</strong> để quét mã QR hiển thị trên màn hình xác minh.</span>
-                            </li>
-                            <li>
-                                <span class="step-num">2</span>
-                                <span><strong>Không cần gửi SMS Verify</strong> trong quy trình này.</span>
-                            </li>
-                            <li>
-                                <span class="step-num">3</span>
-                                <span>Điện thoại dùng để quét <strong>không cần đăng nhập</strong> sẵn tài khoản email đang cần xác minh.</span>
-                            </li>
-                        </ol>
-                        <p class="guide-lead">
-                            Thực hiện đúng quy trình có thể hoàn tất Verify mà không cần SMS (tùy từng trường hợp và yêu cầu xác minh của Google tại thời điểm đăng nhập).
-                        </p>
-                        <div class="guide-warn">
-                            <strong>LƯU Ý:</strong> Không sử dụng <strong>Zalo</strong> hoặc bất kỳ ứng dụng quét QR bên thứ ba nào khác — chỉ dùng <strong>Google Lens</strong>.
-                        </div>
-                    </article>
+                    <div class="post-foot">
+                        <span>Đọc bài viết</span>
+                        <span>→</span>
+                    </div>
+                </a>
 
-                    <article
-                        class="guide-card t-rose"
-                        id="guide-google-one"
-                        data-group="guides"
-                        data-search="google one gói miễn phí ẩn backend ai plus 400gb 12 tháng ai pro 5tb ldplayer 9 android 9 mumu android 15 webview màn hình trắng script 1 16 17 18 thanh toán 0 đồng tài khoản phụ"
-                    >
-                        <div class="cmd-top">
-                            <div class="cmd-left">
-                                <span class="cmd-name">#google-one-hidden-plan</span>
-                                <span class="cmd-badge warn">Cần tài khoản phụ · Tự kiểm tra 0đ</span>
-                            </div>
-                        </div>
-                        <div class="guide-title">Quét gói miễn phí ẩn backend Google One (AI Plus 400GB / AI Pro 5TB)</div>
-                        <p class="guide-lead">
-                            <strong>Nguyên lý cốt lõi:</strong> Sử dụng giả lập để vượt qua giới hạn giao diện chính thức, tự động quét toàn bộ điều kiện nhận ưu đãi chưa được kích hoạt trong tài khoản rồi ép mở trang thanh toán Google Play (cộng đồng ghi nhận quét ra <strong>AI Plus 400GB miễn phí 12 tháng</strong> và bản dùng thử <strong>AI Pro 5TB</strong>).
-                        </p>
-                        <ol class="guide-steps">
-                            <li>
-                                <span class="step-num">1</span>
-                                <span><strong>Chọn đúng giả lập:</strong> Bắt buộc dùng <strong>LDPlayer 9 (Android 9)</strong>. Tránh dùng <strong>MuMu Android 15</strong> vì phiên bản WebView cũ khiến bước xác minh con người bị kẹt ở màn hình trắng.</span>
-                            </li>
-                            <li>
-                                <span class="step-num">2</span>
-                                <span><strong>Đăng nhập &amp; chạy script:</strong> Đăng nhập tài khoản Google cần thử vào giả lập, giải nén rồi chạy script quét ưu đãi.</span>
-                            </li>
-                            <li>
-                                <span class="step-num">3</span>
-                                <span><strong>Chuẩn bị môi trường:</strong> Khi terminal nhận diện được thiết bị giả lập, nhập <span class="chip-code">1</span> để chạy <strong>«Chuẩn bị môi trường bằng một cú nhấp»</strong>.</span>
-                            </li>
-                            <li>
-                                <span class="step-num">4</span>
-                                <span><strong>Chọn chế độ quét trong menu:</strong> Nhập <span class="chip-code">16</span>, <span class="chip-code">17</span> hoặc <span class="chip-code">18</span> tùy mục tiêu (chi tiết bên dưới).</span>
-                            </li>
-                            <li>
-                                <span class="step-num">5</span>
-                                <span><strong>Đối chiếu trước khi bấm đăng ký:</strong> Khi script mở trang thanh toán Google Play, <strong>tự mắt kiểm tra kỹ mục «Hôm nay» phải hiển thị 0 đồng</strong>, đối chiếu chắc chắn rồi mới tự tay bấm đăng ký.</span>
-                            </li>
-                        </ol>
-                        <div class="guide-options">
-                            <div class="guide-opt">
-                                <div class="guide-opt-head">
-                                    <span class="guide-opt-code">Menu 16</span>
-                                    <button class="btn-mini" data-copy="16">Copy</button>
-                                </div>
-                                <div class="guide-opt-title">Gói miễn phí toàn bộ</div>
-                                <div class="guide-opt-desc">Quét tất cả ưu đãi miễn phí khả dụng trên tài khoản.</div>
-                            </div>
-                            <div class="guide-opt">
-                                <div class="guide-opt-head">
-                                    <span class="guide-opt-code">Menu 17</span>
-                                    <button class="btn-mini" data-copy="17">Copy</button>
-                                </div>
-                                <div class="guide-opt-title">Gói an toàn</div>
-                                <div class="guide-opt-desc">Lựa chọn ưu tiên độ ổn định khi muốn chạy chắc ăn.</div>
-                            </div>
-                            <div class="guide-opt">
-                                <div class="guide-opt-head">
-                                    <span class="guide-opt-code">Menu 18</span>
-                                    <button class="btn-mini" data-copy="18">Copy</button>
-                                </div>
-                                <div class="guide-opt-title">Thử chồng hai gói Pro</div>
-                                <div class="guide-opt-desc">Kiểm tra khả năng áp dụng chồng ưu đãi Pro.</div>
-                            </div>
-                        </div>
-                        <div class="guide-warn">
-                            <strong>CẢNH BÁO RỦI RO:</strong> Cách ép gọi giao diện ẩn có thể bị Google vá bất cứ lúc nào. Tuyệt đối <strong>không dùng tài khoản chính</strong> đang gắn tài sản quan trọng để thử — chỉ sử dụng <strong>tài khoản phụ nhàn rỗi</strong>.
-                        </div>
-                    </article>
-                </div>
-            </section>
-
-            <div class="empty-state" id="emptyState">
-                <p>Không tìm thấy mục nào khớp với từ khóa của bạn.</p>
-                <button class="btn-primary-pill" id="resetBtn">Hiển thị lại tất cả</button>
+                <a
+                    href="/san-goi-google-one-an/"
+                    class="post-card t-rose"
+                    data-search="google one gói miễn phí ẩn backend ai plus 400gb 12 tháng ai pro 5tb ldplayer 9 android 9 mumu android 15 webview 16 17 18"
+                >
+                    <div class="post-card-top">
+                        <span class="post-slug">/san-goi-google-one-an</span>
+                        <span class="cmd-badge warn">Thủ thuật · Rủi ro</span>
+                    </div>
+                    <div class="post-title">Quét gói miễn phí ẩn backend Google One</div>
+                    <div class="post-excerpt">
+                        Quy trình dùng giả lập LDPlayer 9 (Android 9), chạy script chọn menu 16 / 17 / 18 để quét AI Plus 400GB 12 tháng hoặc AI Pro 5TB và đối chiếu 0 đồng.
+                    </div>
+                    <div class="post-foot">
+                        <span>Đọc bài viết</span>
+                        <span>→</span>
+                    </div>
+                </a>
             </div>
+        </section>
 
-            <div class="note-card">
-                <strong>Mẹo tiết kiệm hạn mức (Quota):</strong> Nên ưu tiên dùng <code class="c-k1">/plan</code>, <code class="c-k2">/grill-me</code> và <code class="c-k3">/compact</code> để chốt chuẩn trước khi chạy code. Các lệnh đa luồng như <code class="c-k4">/teamwork</code>, <code class="c-k5">/boost</code> và đặc biệt là <code class="c-k2">/swarm</code> sẽ gọi nhiều Agent cùng lúc nên tiêu hao hạn mức nhanh hơn.
+        <div class="empty-state" id="emptyState">
+            <p>Không tìm thấy bài viết nào khớp với từ khóa của bạn.</p>
+            <button class="btn-primary-pill" id="resetBtn">Hiển thị lại tất cả</button>
+        </div>
+
+        <section>
+            <div class="section-head">
+                <div class="section-title-row">
+                    <span class="section-bar dot-cyan"></span>
+                    <h2>Thông tin &amp; Kết nối</h2>
+                </div>
             </div>
-        </main>
-    </div>
+            <div class="info-grid">
+                <div class="info-card">
+                    <span class="info-label">Tác giả</span>
+                    <span class="info-value">Đoàn Minh Quân</span>
+                </div>
+                <div class="info-card">
+                    <span class="info-label">GitHub</span>
+                    <a href="https://github.com/azmedia2006" target="_blank" rel="noopener noreferrer" class="info-value">github.com/azmedia2006 ↗</a>
+                </div>
+                <div class="info-card">
+                    <span class="info-label">Email liên hệ</span>
+                    <button type="button" class="info-value" data-copy="doanminhquan3322@gmail.com" style="background:none;border:none;padding:0;text-align:left;cursor:pointer;font-family:inherit;">
+                        <span>doanminhquan3322@gmail.com</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <span>© <span id="year">2026</span> Đoàn Minh Quân · minhquandev.ggff.net</span>
+            <a href="/skills-antigravity/">Skills Antigravity</a>
+        </footer>
+    </main>
 
     <button class="top-fab" id="topFab" aria-label="Lên đầu trang">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
@@ -1001,7 +233,6 @@
     </button>
 
     <div class="toast" id="toast"></div>
-
-    <script src="./script.js?v=2"></script>
+    <script src="/script.js?v=3"></script>
 </body>
 </html>
