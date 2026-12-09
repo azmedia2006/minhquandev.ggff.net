@@ -15,8 +15,8 @@ Mỗi tuyến nội dung được thiết kế giao diện riêng phù hợp v�
 | :--- | :--- | :--- |
 | [`/`](https://minhquandev.ggff.net/) | Bảng tin kỹ thuật & Giới thiệu tác giả | Giao diện **Facebook Newsfeed 3 cột** (Stories, lọc danh mục, tìm kiếm, Thích/Lưu bài, Sáng/Tối) |
 | [`/skills-antigravity/`](https://minhquandev.ggff.net/skills-antigravity/) | Tra cứu **20 Lệnh & Skills** trên Google Antigravity | **Antigravity Prism App** (sidebar danh mục, tìm kiếm không dấu, copy nhanh, PWA) |
-| [`/verify-antigravity-khong-can-sms/`](https://minhquandev.ggff.net/verify-antigravity-khong-can-sms/) | Hướng dẫn **Verify Antigravity không cần SMS** (Google Lens QR) | **Google Lens Studio** (mô phỏng điện thoại quét QR + tab 3 bước + checklist) |
-| [`/san-goi-google-one-an/`](https://minhquandev.ggff.net/san-goi-google-one-an/) | Quy trình quét gói miễn phí ẩn backend **Google One** (400GB / 5TB) | **Lab Console Terminal** (mô phỏng lệnh `1`/`16`/`17`/`18`, so sánh LDPlayer 9 vs MuMu 15, đối chiếu 0đ) |
+| [`/verify-antigravity-khong-can-sms/`](https://minhquandev.ggff.net/verify-antigravity-khong-can-sms/) | Hướng dẫn **Verify Antigravity không cần SMS** (Google Lens QR) | **Bài viết tối giản** (kiểu ghi chú đọc tập trung, Sáng/Tối) |
+| [`/san-goi-google-one-an/`](https://minhquandev.ggff.net/san-goi-google-one-an/) | Quy trình quét gói miễn phí ẩn backend **Google One** (400GB / 5TB) | **Tài liệu kỹ thuật** (mục lục bên trái, bảng so sánh & ghi chú cảnh báo, Sáng/Tối) |
 
 ---
 

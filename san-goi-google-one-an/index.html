@@ -3,179 +3,150 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-    <title>LAB://google-one — Quét gói miễn phí ẩn 400GB / 5TB | minhquandev.ggff.net</title>
-    <meta name="description" content="Console mô phỏng và hướng dẫn quét gói miễn phí ẩn backend Google One (AI Plus 400GB 12 tháng / AI Pro 5TB) bằng giả lập LDPlayer 9.">
-    <meta name="theme-color" content="#05070a">
+    <title>Quét gói miễn phí ẩn trong backend Google One | minhquandev.ggff.net</title>
+    <meta name="description" content="Tài liệu quy trình dùng giả lập LDPlayer 9 (Android 9) quét điều kiện ưu đãi ẩn Google One (AI Plus 400GB 12 tháng, AI Pro 5TB) và lưu ý an toàn tài khoản.">
+    <meta name="theme-color" content="#f6f8fa" id="themeColorMeta">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
-    <link rel="stylesheet" href="/lab.css?v=8">
+    <link rel="stylesheet" href="/lab.css?v=10">
 </head>
 <body>
-    <header class="os-bar">
-        <div class="os-bar-inner">
-            <div class="os-dots">
-                <i></i><i></i><i></i>
-                <span class="os-title">google-one-scanner.sh — LDPlayer 9 [Android 9]</span>
-            </div>
-            <nav class="os-nav" aria-label="Điều hướng">
-                <a href="/">← Bảng tin</a>
+    <header class="doc-header">
+        <div class="doc-header-inner">
+            <a href="/" class="doc-brand">← Trang chủ minhquandev.ggff.net</a>
+            <div class="doc-nav">
                 <a href="/skills-antigravity/">Skills Antigravity</a>
                 <a href="/verify-antigravity-khong-can-sms/">Verify QR</a>
-            </nav>
+                <button type="button" class="doc-theme" id="themeBtn" aria-label="Đổi giao diện Sáng / Tối">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                </button>
+            </div>
         </div>
     </header>
 
-    <main class="console-grid">
-        <section class="term-window" aria-label="Mô phỏng Terminal Script">
-            <div class="term-head">
-                <span>TERMINAL · MENU TƯƠNG TÁC</span>
-                <span class="term-status">DEVICE: LDPlayer-9 (Android 9)</span>
-            </div>
+    <div class="doc-layout">
+        <aside class="doc-toc" aria-label="Mục lục">
+            <div class="doc-toc-title">Mục lục</div>
+            <ul>
+                <li><a href="#nguyen-ly">Nguyên lý hoạt động</a></li>
+                <li><a href="#gia-lap">Chọn giả lập Android</a></li>
+                <li><a href="#quy-trinh">Quy trình thực hiện</a></li>
+                <li><a href="#menu">Các tùy chọn menu</a></li>
+                <li><a href="#luu-y">Kiểm tra &amp; Rủi ro</a></li>
+            </ul>
+        </aside>
 
-            <div class="term-log" id="termLog">
-                <div class="log-line c-muted">$ ./scan_google_one.sh</div>
-                <div class="log-line c-green">[OK] Phát hiện thiết bị giả lập LDPlayer 9 (Android 9)</div>
-                <div class="log-line c-cyan">[INFO] Sẵn sàng. Nhập [1] trước khi chọn [16], [17] hoặc [18].</div>
-                <div class="log-line c-amber">&gt; Bấm vào các lệnh bên dưới để xem mô phỏng luồng chạy...</div>
-            </div>
+        <article class="doc-article">
+            <div class="doc-kicker">Ghi chú kỹ thuật · Google One</div>
+            <h1>Quét gói miễn phí ẩn trong backend Google One</h1>
 
-            <div class="cmd-pad">
-                <div class="pad-label">Bước chuẩn bị &amp; Menu quét ưu đãi</div>
-                <div class="cmd-row">
-                    <button type="button" class="cmd-trigger" data-sim="1"><b>[1]</b> Chuẩn bị môi trường bằng một cú nhấp</button>
-                    <button type="button" class="copy-mini" data-copy="1">Copy 1</button>
-                </div>
-                <div class="cmd-row">
-                    <button type="button" class="cmd-trigger" data-sim="16"><b>[16]</b> Gói miễn phí toàn bộ (AI Plus 400GB / AI Pro 5TB)</button>
-                    <button type="button" class="copy-mini" data-copy="16">Copy 16</button>
-                </div>
-                <div class="cmd-row">
-                    <button type="button" class="cmd-trigger" data-sim="17"><b>[17]</b> Gói an toàn (Khuyên dùng khi muốn chắc ăn)</button>
-                    <button type="button" class="copy-mini" data-copy="17">Copy 17</button>
-                </div>
-                <div class="cmd-row">
-                    <button type="button" class="cmd-trigger" data-sim="18"><b>[18]</b> Thử chồng hai gói Pro</button>
-                    <button type="button" class="copy-mini" data-copy="18">Copy 18</button>
-                </div>
-            </div>
+            <p id="nguyen-ly">
+                Cộng đồng vừa chia sẻ bộ công cụ quét điều kiện nhận ưu đãi, có thể quét ra các bản dùng thử miễn phí ẩn mà giao diện chính thức không hiển thị, gói lại rồi tự động mở trang thanh toán Google Play. Đã có trường hợp quét liên tục được <strong>AI Plus 400GB miễn phí 12 tháng</strong> và bản dùng thử miễn phí <strong>AI Pro 5TB</strong>.
+            </p>
+            <p>
+                <strong>Nguyên lý cốt lõi:</strong> Dùng giả lập Android để vượt qua giới hạn giao diện, tự động quét mọi điều kiện nhận ưu đãi chưa được kích hoạt trong tài khoản rồi ép mở trang thanh toán Google Play.
+            </p>
 
-            <div class="billing-preview">
-                <div class="c-amber"><strong>ĐỐI CHIẾU TRANG THANH TOÁN GOOGLE PLAY</strong></div>
-                <div id="billPlan" style="margin-top:4px;">Gói mục tiêu: AI Plus 400GB (12 tháng) / AI Pro 5TB (dùng thử)</div>
-                <div class="bp-row">
-                    <span>Số tiền ghi mục <strong>«Hôm nay»</strong>:</span>
-                    <span class="bp-price">0 đồng ✓</span>
-                </div>
-            </div>
-        </section>
+            <h2 id="gia-lap">Chọn giả lập phù hợp</h2>
+            <p>
+                Nhất định phải chọn <strong>LDPlayer 9 (Android 9)</strong>, không dùng bản <strong>Android 15 của MuMu</strong>:
+            </p>
 
-        <section class="brief-pane">
-            <article class="brief-card">
-                <h1>Lật tẩy &amp; quét gói miễn phí ẩn trong backend Google One</h1>
-                <p>
-                    Bộ công cụ quét điều kiện nhận ưu đãi có thể dò ra các bản dùng thử miễn phí mà giao diện chính thức không hiển thị, gói lại rồi tự động mở trang thanh toán Google Play. Cộng đồng ghi nhận đã quét được <strong>AI Plus 400GB miễn phí 12 tháng</strong> và bản dùng thử miễn phí <strong>AI Pro 5TB</strong>.
-                </p>
-                <p style="margin-top:10px;">
-                    <strong>Nguyên lý cốt lõi:</strong> Dùng giả lập để vượt qua giới hạn giao diện, tự động quét mọi điều kiện nhận ưu đãi chưa kích hoạt trong tài khoản rồi ép mở trang thanh toán Google Play.
-                </p>
-            </article>
-
-            <article class="brief-card">
-                <h2 style="font-size:16px;">So sánh môi trường giả lập</h2>
-                <table class="emu-table">
+            <div class="doc-table-wrap">
+                <table class="doc-table">
                     <thead>
                         <tr>
                             <th>Giả lập</th>
-                            <th>Trạng thái</th>
-                            <th>Lý do kỹ thuật</th>
+                            <th>Hệ điều hành</th>
+                            <th>Tình trạng</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
-                            <td><strong>LDPlayer 9 (Android 9)</strong></td>
-                            <td class="tag-ok">BẮT BUỘC CHỌN</td>
-                            <td>Tương thích WebView &amp; Google Play để mở trang xác minh và thanh toán bình thường.</td>
+                            <td><strong>LDPlayer 9</strong></td>
+                            <td>Android 9</td>
+                            <td>Hoạt động bình thường, mở được trang xác minh &amp; thanh toán.</td>
                         </tr>
                         <tr>
-                            <td><strong>MuMu (Android 15)</strong></td>
-                            <td class="tag-bad">TRÁNH DÙNG</td>
+                            <td><strong>MuMu</strong></td>
+                            <td>Android 15</td>
                             <td>Phiên bản WebView quá cũ khiến bước xác minh con người bị kẹt luôn ở màn hình trắng.</td>
                         </tr>
                     </tbody>
                 </table>
-            </article>
-
-            <article class="brief-card">
-                <h2 style="font-size:16px;">Quy trình 4 bước</h2>
-                <ol class="step-ol">
-                    <li>Đăng nhập tài khoản Google phụ cần săn ưu đãi vào <strong>LDPlayer 9</strong>, giải nén rồi chạy script.</li>
-                    <li>Khi terminal nhận diện được giả lập, nhập <strong>1</strong> để chạy <strong>«Chuẩn bị môi trường bằng một cú nhấp»</strong>.</li>
-                    <li>Trong menu, chọn <strong>16</strong> «Gói miễn phí toàn bộ» (muốn chắc ăn chọn <strong>17</strong> Gói an toàn, hoặc <strong>18</strong> Thử chồng hai gói Pro).</li>
-                    <li>Khi trang thanh toán bật lên, <strong>tự mắt kiểm tra kỹ số tiền ghi «Hôm nay» phải là 0 đồng</strong> rồi mới tự tay bấm đăng ký.</li>
-                </ol>
-            </article>
-
-            <div class="hazard-box">
-                <strong>CẢNH BÁO AN TOÀN:</strong> Cách ép gọi giao diện ẩn có thể bị Google vá bất cứ lúc nào. Đừng dùng tài khoản chính đang gắn tài sản quan trọng để thử — chỉ dùng <strong>tài khoản phụ nhàn rỗi</strong> là an toàn nhất.
             </div>
-        </section>
-    </main>
+
+            <h2 id="quy-trinh">Quy trình thực hiện</h2>
+            <ol class="doc-steps">
+                <li>Đăng nhập tài khoản Google cần săn ưu đãi vào giả lập <strong>LDPlayer 9</strong>, giải nén công cụ rồi chạy script.</li>
+                <li>Sau khi terminal nhận diện được thiết bị giả lập, nhập <code>1</code> để chạy <strong>«Chuẩn bị môi trường bằng một cú nhấp»</strong>.</li>
+                <li>Trong menu, chọn <code>16</code> «Gói miễn phí toàn bộ» (hoặc <code>17</code> / <code>18</code> tùy nhu cầu).</li>
+                <li>Chờ script tự động gọi và mở trang thanh toán Google Play để kiểm tra số tiền trước khi xác nhận.</li>
+            </ol>
+
+            <h2 id="menu">Các tùy chọn trong Menu</h2>
+            <div class="doc-table-wrap">
+                <table class="doc-table">
+                    <thead>
+                        <tr>
+                            <th>Mã chọn</th>
+                            <th>Tên chế độ</th>
+                            <th>Ghi chú</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>16</code></td>
+                            <td>Gói miễn phí toàn bộ</td>
+                            <td>Quét toàn bộ các gói ưu đãi miễn phí ẩn khả dụng.</td>
+                        </tr>
+                        <tr>
+                            <td><code>17</code></td>
+                            <td>Gói an toàn</td>
+                            <td>Nên chọn nếu muốn chạy theo hướng chắc ăn hơn.</td>
+                        </tr>
+                        <tr>
+                            <td><code>18</code></td>
+                            <td>Thử chồng hai gói Pro</td>
+                            <td>Thử áp dụng chồng điều kiện của hai gói Pro.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 id="luu-y">Kiểm tra thanh toán &amp; An toàn tài khoản</h2>
+            <div class="doc-note">
+                <strong>Đối chiếu bắt buộc:</strong> Sau khi script mở trang thanh toán, nhất định phải tự mắt kiểm tra kỹ số tiền ghi <strong>«Hôm nay» phải là 0 đồng</strong>, đối chiếu cho chắc rồi mới tự tay bấm đăng ký.
+            </div>
+
+            <div class="doc-danger">
+                <strong>Cảnh báo tài khoản:</strong> Cách ép gọi giao diện ẩn có thể bị Google vá bất cứ lúc nào. Đừng dùng tài khoản chính đang gắn các tài sản quan trọng để thử — dùng <strong>tài khoản phụ nhàn rỗi</strong> là an toàn nhất.
+            </div>
+
+            <footer class="doc-foot">
+                <a href="/">← Quay lại bảng tin</a>
+                <a href="/verify-antigravity-khong-can-sms/">Xem mẹo Verify QR không SMS →</a>
+            </footer>
+        </article>
+    </div>
 
     <script>
       (() => {
-        const log = document.getElementById('termLog');
-        const billPlan = document.getElementById('billPlan');
-        const simData = {
-          '1': [
-            ['c-cyan', '> Input: 1 — Chuẩn bị môi trường bằng một cú nhấp'],
-            ['c-green', '[OK] Đã cấu hình xong môi trường thiết bị giả lập LDPlayer 9.'],
-            ['c-amber', '[NEXT] Chọn menu 16, 17 hoặc 18 để quét ưu đãi backend.']
-          ],
-          '16': [
-            ['c-cyan', '> Input: 16 — Gói miễn phí toàn bộ'],
-            ['c-green', '[SCAN] Đang quét điều kiện ưu đãi ẩn trên Google One backend...'],
-            ['c-green', '[FOUND] Phát hiện gói khả dụng → Ép mở trang thanh toán Google Play.'],
-            ['c-amber', '[CHECK] Tự mắt kiểm tra mục «Hôm nay» = 0 đồng trước khi bấm đăng ký!']
-          ],
-          '17': [
-            ['c-cyan', '> Input: 17 — Gói an toàn'],
-            ['c-green', '[SCAN] Chạy luồng quét ổn định, ưu tiên độ an toàn...'],
-            ['c-green', '[FOUND] Mở trang thanh toán Google Play cho ưu đãi hợp lệ.'],
-            ['c-amber', '[CHECK] Đối chiếu kỹ mục «Hôm nay» = 0 đồng rồi mới xác nhận.']
-          ],
-          '18': [
-            ['c-cyan', '> Input: 18 — Thử chồng hai gói Pro'],
-            ['c-green', '[SCAN] Kiểm tra điều kiện áp dụng chồng hai gói Pro...'],
-            ['c-amber', '[CHECK] Nếu trang thanh toán mở ra, đối chiếu số tiền «Hôm nay» = 0 đồng!']
-          ]
-        };
-
-        document.querySelectorAll('[data-sim]').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            const key = btn.dataset.sim;
-            const lines = simData[key];
-            if (!lines || !log) return;
-            log.innerHTML = lines.map(([cls, txt]) => `<div class="log-line ${cls}">${txt}</div>`).join('');
-            if (billPlan) {
-              billPlan.textContent = key === '18'
-                ? 'Chế độ: Thử chồng hai gói Pro (AI Pro 5TB)'
-                : 'Gói mục tiêu: AI Plus 400GB (12 tháng) / AI Pro 5TB (dùng thử)';
-            }
-          });
-        });
-
-        document.querySelectorAll('[data-copy]').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            const val = btn.dataset.copy;
-            if (!val) return;
-            const orig = btn.textContent;
-            if (navigator.clipboard && window.isSecureContext) {
-              navigator.clipboard.writeText(val).then(() => {
-                btn.textContent = 'Copied!';
-                setTimeout(() => { btn.textContent = orig; }, 1000);
-              }).catch(() => {});
-            }
-          });
+        const btn = document.getElementById('themeBtn');
+        const meta = document.getElementById('themeColorMeta');
+        function applyTheme(m) {
+          if (m === 'dark') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+            meta?.setAttribute('content', '#0d1117');
+          } else {
+            document.documentElement.removeAttribute('data-theme');
+            meta?.setAttribute('content', '#f6f8fa');
+          }
+          try { localStorage.setItem('agy_prism_theme', m); } catch {}
+        }
+        try { const s = localStorage.getItem('agy_prism_theme'); if (s) applyTheme(s); } catch {}
+        btn?.addEventListener('click', () => {
+          applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
         });
       })();
     </script>
