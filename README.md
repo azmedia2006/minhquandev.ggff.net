@@ -3,7 +3,6 @@
 Trang thông tin, bảng tin kỹ thuật và kho tra cứu **Antigravity Skills & Hướng dẫn thực chiến** của **Đoàn Minh Quân**, triển khai tĩnh trên **GitHub Pages** kết hợp **Cloudflare Edge DNS/TLS**.
 
 - **Website:** https://minhquandev.ggff.net/
-- **Repository:** https://github.com/azmedia2006/minhquandev.ggff.net
 - **Tác giả:** Đoàn Minh Quân (`doanminhquan3322@gmail.com` · [@minhquan247](https://github.com/minhquan247))
 
 ---
