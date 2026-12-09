@@ -1,12 +1,13 @@
-const CACHE_NAME = 'antigravity-pwa-v8';
+const CACHE_NAME = 'antigravity-pwa-v9';
 const ASSETS = [
   '/',
   '/index.html',
-  '/news.css?v=8',
+  '/avatar-cat.jpg',
+  '/news.css?v=9',
   '/verify.css?v=8',
   '/lab.css?v=8',
   '/styles.css?v=3',
-  '/script.js?v=8',
+  '/script.js?v=9',
   '/skills-antigravity/',
   '/skills-antigravity/index.html',
   '/verify-antigravity-khong-can-sms/',
@@ -40,7 +41,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
-  if (/\.(png|svg|webmanifest)$/i.test(url.pathname)) {
+  if (/\.(png|jpe?g|svg|webmanifest)$/i.test(url.pathname)) {
     event.respondWith(
       caches.match(event.request).then(
         (cached) =>
