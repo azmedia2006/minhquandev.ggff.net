@@ -1,12 +1,12 @@
-const CACHE_NAME = 'antigravity-pwa-v5';
+const CACHE_NAME = 'antigravity-pwa-v6';
 const ASSETS = [
   '/',
   '/index.html',
-  '/news.css?v=4',
+  '/news.css?v=6',
   '/verify.css?v=5',
   '/lab.css?v=5',
   '/styles.css?v=3',
-  '/script.js?v=5',
+  '/script.js?v=6',
   '/skills-antigravity/',
   '/skills-antigravity/index.html',
   '/verify-antigravity-khong-can-sms/',

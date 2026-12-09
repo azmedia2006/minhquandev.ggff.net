@@ -3,177 +3,343 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-    <title>MINH QUÂN DEV — Bảng tin kỹ thuật &amp; Tài nguyên | minhquandev.ggff.net</title>
-    <meta name="description" content="Bảng tin kỹ thuật của Đoàn Minh Quân (Minh Quân Dev): Tra cứu 20 Lệnh &amp; Skills Antigravity, hướng dẫn Verify QR không cần SMS và thủ thuật Google One.">
+    <title>MINH QUÂN DEV — Bảng tin &amp; Tài nguyên | minhquandev.ggff.net</title>
+    <meta name="description" content="Bảng tin cá nhân của Đoàn Minh Quân (Minh Quân Dev): Tra cứu 20 Lệnh &amp; Skills Antigravity, hướng dẫn Verify QR không cần SMS và thủ thuật Google One.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://minhquandev.ggff.net/">
     <meta property="og:title" content="MINH QUÂN DEV — Bảng tin kỹ thuật">
-    <meta property="og:description" content="Bảng tin bài viết hướng dẫn Antigravity Skills, Verify QR Google Lens và quét gói ẩn Google One.">
-    <meta name="theme-color" content="#f6f7f9" id="themeColorMeta">
+    <meta property="og:description" content="Tổng hợp Antigravity Skills, Verify QR Google Lens và quét gói ẩn Google One tại minhquandev.ggff.net.">
+    <meta name="theme-color" content="#ffffff" id="themeColorMeta">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
     <link rel="icon" type="image/svg+xml" href="/icon.svg">
     <link rel="apple-touch-icon" sizes="180x180" href="/icon-180.png">
-    <link rel="stylesheet" href="/news.css?v=4">
+    <link rel="stylesheet" href="/news.css?v=6">
 </head>
 <body>
-    <header class="masthead">
-        <div class="masthead-inner">
-            <a href="/" class="masthead-brand">
-                <img src="/icon-192.png" alt="MINH QUÂN DEV">
-                <div class="masthead-title">
-                    <strong>MINH QUÂN DEV</strong>
-                    <span>minhquandev.ggff.net · bảng tin</span>
-                </div>
+    <header class="fb-nav">
+        <div class="fb-nav-left">
+            <a href="/" class="fb-logo" aria-label="MINH QUÂN DEV">
+                <img src="/icon-192.png" alt="Logo">
             </a>
+            <div class="fb-search">
+                <span class="fb-search-ico">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7.5"/><line x1="20" y1="20" x2="16.4" y2="16.4"/></svg>
+                </span>
+                <input type="text" id="feedSearch" placeholder="Tìm trên Minh Quân Dev" autocomplete="off">
+            </div>
+        </div>
 
-            <nav class="masthead-nav" aria-label="Điều hướng">
-                <a href="/" class="m-nav-link active">Bảng tin</a>
-                <a href="/skills-antigravity/" class="m-nav-link">Skills Antigravity</a>
-                <a href="/verify-antigravity-khong-can-sms/" class="m-nav-link">Verify QR</a>
-                <a href="/san-goi-google-one-an/" class="m-nav-link">Google One</a>
-                <button class="icon-btn" id="themeBtn" aria-label="Đổi giao diện Sáng / Tối" title="Đổi giao diện Sáng / Tối">
-                    <svg id="iconSun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><circle cx="12" cy="12" r="4.5"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/></svg>
-                    <svg id="iconMoon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-                </button>
-            </nav>
+        <nav class="fb-nav-center" aria-label="Điều hướng chính">
+            <a href="/" class="fb-tab active">Bảng tin</a>
+            <a href="/skills-antigravity/" class="fb-tab">Skills Antigravity</a>
+            <a href="/verify-antigravity-khong-can-sms/" class="fb-tab">Verify QR</a>
+            <a href="/san-goi-google-one-an/" class="fb-tab">Google One</a>
+        </nav>
+
+        <div class="fb-nav-right">
+            <button type="button" class="fb-pwa-pill hidden" id="installBtn">Cài App</button>
+            <a href="https://github.com/azmedia2006" target="_blank" rel="noopener noreferrer" class="fb-circle-btn" title="GitHub @azmedia2006" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+            </a>
+            <button type="button" class="fb-circle-btn" id="themeBtn" title="Đổi giao diện Sáng / Tối" aria-label="Đổi giao diện Sáng / Tối">
+                <svg id="iconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><circle cx="12" cy="12" r="4.5"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/></svg>
+                <svg id="iconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </button>
         </div>
     </header>
 
-    <div class="ticker">
-        <div class="ticker-inner">
-            <span class="ticker-live"><span class="ticker-dot"></span> Tin mới cập nhật</span>
-            <span>Chọn bài viết bên dưới để mở trang hướng dẫn hoặc giao diện tra cứu chuyên biệt.</span>
-        </div>
-    </div>
+    <div class="fb-shell">
+        <aside class="fb-left" aria-label="Lối tắt bên trái">
+            <a href="/" class="rail-item">
+                <span class="rail-ico ri-avatar"><img src="/icon-192.png" alt="Đoàn Minh Quân"></span>
+                <span>Đoàn Minh Quân</span>
+            </a>
+            <a href="/skills-antigravity/" class="rail-item">
+                <span class="rail-ico ri-violet">⚡</span>
+                <span>Skills Antigravity (20)</span>
+            </a>
+            <a href="/verify-antigravity-khong-can-sms/" class="rail-item">
+                <span class="rail-ico ri-green">📷</span>
+                <span>Verify QR không SMS</span>
+            </a>
+            <a href="/san-goi-google-one-an/" class="rail-item">
+                <span class="rail-ico ri-rose">🧪</span>
+                <span>Quét Google One ẩn</span>
+            </a>
+            <button type="button" class="rail-item" data-cat="saved">
+                <span class="rail-ico ri-amber">🔖</span>
+                <span>Bài viết đã lưu</span>
+            </button>
 
-    <main class="news-wrap">
-        <section>
-            <div class="toolbar">
-                <div class="cat-tabs" role="tablist">
-                    <button class="cat-tab active" data-cat="all">Tất cả (3)</button>
-                    <button class="cat-tab" data-cat="antigravity">Antigravity</button>
-                    <button class="cat-tab" data-cat="verify">Verify QR</button>
-                    <button class="cat-tab" data-cat="google-one">Google One</button>
+            <hr class="rail-divider">
+            <div class="rail-heading"><span>Lối tắt của bạn</span></div>
+
+            <a href="https://github.com/azmedia2006/minhquandev.ggff.net" target="_blank" rel="noopener noreferrer" class="rail-item">
+                <span class="rail-ico ri-slate">📦</span>
+                <span>Repo minhquandev.ggff.net</span>
+            </a>
+            <button type="button" class="rail-item" data-copy="doanminhquan3322@gmail.com">
+                <span class="rail-ico ri-blue">✉️</span>
+                <span>Copy Email liên hệ</span>
+            </button>
+        </aside>
+
+        <main class="fb-feed">
+            <section class="stories-row" aria-label="Tin nổi bật nhanh">
+                <a href="/skills-antigravity/" class="story-card st-2">
+                    <span class="story-ring">/</span>
+                    <span class="story-label">20 Lệnh &amp; Skills Antigravity</span>
+                </a>
+                <a href="/verify-antigravity-khong-can-sms/" class="story-card st-3">
+                    <span class="story-ring">QR</span>
+                    <span class="story-label">Verify bằng Google Lens</span>
+                </a>
+                <a href="/san-goi-google-one-an/" class="story-card st-4">
+                    <span class="story-ring">5TB</span>
+                    <span class="story-label">Quét Google One ẩn (LD9)</span>
+                </a>
+                <a href="https://github.com/azmedia2006" target="_blank" rel="noopener noreferrer" class="story-card st-1">
+                    <span class="story-ring">GH</span>
+                    <span class="story-label">GitHub @azmedia2006</span>
+                </a>
+            </section>
+
+            <section class="fb-card composer">
+                <div class="composer-top">
+                    <img src="/icon-192.png" alt="Minh Quân" class="composer-avatar">
+                    <a href="/skills-antigravity/" class="composer-prompt">Quân ơi, mở nhanh kho 20 Skills Antigravity hoặc lọc bài viết bên dưới...</a>
                 </div>
-                <div class="feed-search">
-                    <input type="text" id="feedSearch" placeholder="Lọc nhanh bài viết..." autocomplete="off">
+                <div class="composer-actions" role="tablist">
+                    <button type="button" class="filter-chip active" data-cat="all">📰 Tất cả bài (3)</button>
+                    <button type="button" class="filter-chip" data-cat="antigravity">⚡ Antigravity</button>
+                    <button type="button" class="filter-chip" data-cat="verify">📷 Verify QR</button>
+                    <button type="button" class="filter-chip" data-cat="google-one">🧪 Google One</button>
                 </div>
+            </section>
+
+            <!-- Post 1: Skills Antigravity -->
+            <article class="fb-card post" data-id="skills" data-cat="antigravity" data-search="skills antigravity 20 lệnh slash commands btw compact plan grill-me learn goal browser schedule automation teamwork boost swarm">
+                <div class="post-head">
+                    <div class="post-author">
+                        <img src="/icon-192.png" alt="Đoàn Minh Quân" class="post-avatar">
+                        <div>
+                            <div class="post-name-row">
+                                <span>Đoàn Minh Quân</span>
+                                <span class="verified" title="Tác giả">✓</span>
+                            </div>
+                            <div class="post-sub">
+                                <span>📌 Bài ghim</span> · <span>Tài liệu Antigravity</span> · <span>🌐 Công khai</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="post-more" data-copy="https://minhquandev.ggff.net/skills-antigravity/" title="Sao chép liên kết">⋯</button>
+                </div>
+
+                <div class="post-text">
+                    Tổng hợp trọn bộ <strong>20 Slash Commands &amp; Skills</strong> tích hợp sẵn trên Antigravity — chia theo 3 nhóm rõ ràng (Điều khiển, Multi-Agent, Hệ thống), có tìm kiếm nhanh, copy lệnh/câu mẫu 1 chạm và cài PWA ngoại tuyến.
+                    <div class="post-tags">#Antigravity #SlashCommands #Skills #MinhQuanDev</div>
+                </div>
+
+                <a href="/skills-antigravity/" class="post-attach">
+                    <div class="attach-banner ab-violet">
+                        <div>
+                            <div class="attach-kicker">MINHQUANDEV.GGFF.NET/SKILLS-ANTIGRAVITY/</div>
+                            <h2>Tra cứu 20 Lệnh &amp; Skills trên Antigravity</h2>
+                        </div>
+                        <span class="attach-pill">Giao diện Prism →</span>
+                    </div>
+                    <div class="attach-meta">
+                        <div>
+                            <div class="attach-domain">minhquandev.ggff.net</div>
+                            <div class="attach-title">/plan · /grill-me · /compact · /goal · /teamwork · /swarm</div>
+                            <div class="attach-desc">Bấm vào để chuyển sang giao diện tra cứu chuyên biệt.</div>
+                        </div>
+                        <span class="attach-btn">Mở ngay</span>
+                    </div>
+                </a>
+
+                <div class="post-stats">
+                    <span class="react-icons"><span class="react-dot">👍</span> <span class="like-count" data-base="128">128</span></span>
+                    <span>20 lệnh · Giao diện riêng</span>
+                </div>
+
+                <div class="post-actions">
+                    <button type="button" class="act-btn like-btn" data-id="skills">👍 Thích</button>
+                    <button type="button" class="act-btn save-btn" data-id="skills">🔖 Lưu bài</button>
+                    <button type="button" class="act-btn" data-copy="https://minhquandev.ggff.net/skills-antigravity/">↗ Chia sẻ</button>
+                </div>
+            </article>
+
+            <!-- Post 2: Verify QR -->
+            <article class="fb-card post" data-id="verify" data-cat="verify" data-search="verify antigravity không cần sms google lens quét mã qr xác minh trực tiếp không dùng zalo email">
+                <div class="post-head">
+                    <div class="post-author">
+                        <img src="/icon-192.png" alt="Đoàn Minh Quân" class="post-avatar">
+                        <div>
+                            <div class="post-name-row">
+                                <span>Đoàn Minh Quân</span>
+                                <span class="verified" title="Tác giả">✓</span>
+                            </div>
+                            <div class="post-sub">
+                                <span>Mẹo Verify QR</span> · <span>Google Lens</span> · <span>🌐 Công khai</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="post-more" data-copy="https://minhquandev.ggff.net/verify-antigravity-khong-can-sms/" title="Sao chép liên kết">⋯</button>
+                </div>
+
+                <div class="post-text">
+                    ⚠️ Bạn nào gặp yêu cầu <strong>SMS Verify</strong> khi đăng nhập Antigravity thì đừng vội gửi SMS nhé! Thử dùng <strong>Google Lens</strong> quét mã QR để xác minh trực tiếp — điện thoại không cần đăng nhập email đó, lưu ý không dùng Zalo hay app quét QR bên thứ ba.
+                    <div class="post-tags">#VerifyNoSMS #GoogleLens #AntigravityTip</div>
+                </div>
+
+                <a href="/verify-antigravity-khong-can-sms/" class="post-attach">
+                    <div class="attach-banner ab-green">
+                        <div>
+                            <div class="attach-kicker">MINHQUANDEV.GGFF.NET/VERIFY-ANTIGRAVITY-KHONG-CAN-SMS/</div>
+                            <h2>Hướng dẫn Verify Antigravity không cần SMS</h2>
+                        </div>
+                        <span class="attach-pill">Studio Checklist →</span>
+                    </div>
+                    <div class="attach-meta">
+                        <div>
+                            <div class="attach-domain">minhquandev.ggff.net</div>
+                            <div class="attach-title">Mô phỏng quét QR Google Lens &amp; Checklist 3 bước</div>
+                            <div class="attach-desc">Giao diện hướng dẫn riêng với checklist tương tác và cảnh báo chi tiết.</div>
+                        </div>
+                        <span class="attach-btn">Xem bài</span>
+                    </div>
+                </a>
+
+                <div class="post-stats">
+                    <span class="react-icons"><span class="react-dot">👍</span> <span class="like-count" data-base="94">94</span></span>
+                    <span>3 bước · Giao diện riêng</span>
+                </div>
+
+                <div class="post-actions">
+                    <button type="button" class="act-btn like-btn" data-id="verify">👍 Thích</button>
+                    <button type="button" class="act-btn save-btn" data-id="verify">🔖 Lưu bài</button>
+                    <button type="button" class="act-btn" data-copy="https://minhquandev.ggff.net/verify-antigravity-khong-can-sms/">↗ Chia sẻ</button>
+                </div>
+            </article>
+
+            <!-- Post 3: Google One -->
+            <article class="fb-card post" data-id="google-one" data-cat="google-one" data-search="google one gói miễn phí ẩn backend ai plus 400gb 12 tháng ai pro 5tb ldplayer 9 android 9 mumu android 15 webview 16 17 18">
+                <div class="post-head">
+                    <div class="post-author">
+                        <img src="/icon-192.png" alt="Đoàn Minh Quân" class="post-avatar">
+                        <div>
+                            <div class="post-name-row">
+                                <span>Đoàn Minh Quân</span>
+                                <span class="verified" title="Tác giả">✓</span>
+                            </div>
+                            <div class="post-sub">
+                                <span>Thủ thuật Google One</span> · <span>LDPlayer 9</span> · <span>🌐 Công khai</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="post-more" data-copy="https://minhquandev.ggff.net/san-goi-google-one-an/" title="Sao chép liên kết">⋯</button>
+                </div>
+
+                <div class="post-text">
+                    Gói miễn phí ẩn trong backend Google One: cộng đồng dùng giả lập <strong>LDPlayer 9 (Android 9)</strong> (tránh MuMu Android 15 bị kẹt WebView trắng) chạy script chọn <strong>1</strong> → <strong>16 / 17 / 18</strong> để quét AI Plus 400GB 12 tháng hoặc AI Pro 5TB. Luôn đối chiếu mục <strong>«Hôm nay» = 0 đồng</strong> và chỉ dùng tài khoản phụ!
+                    <div class="post-tags">#GoogleOne #LDPlayer9 #AIPlus400GB #AIPro5TB</div>
+                </div>
+
+                <a href="/san-goi-google-one-an/" class="post-attach">
+                    <div class="attach-banner ab-dark">
+                        <div>
+                            <div class="attach-kicker">MINHQUANDEV.GGFF.NET/SAN-GOI-GOOGLE-ONE-AN/</div>
+                            <h2>Quét gói miễn phí ẩn backend Google One</h2>
+                        </div>
+                        <span class="attach-pill">Lab Console →</span>
+                    </div>
+                    <div class="attach-meta">
+                        <div>
+                            <div class="attach-domain">minhquandev.ggff.net</div>
+                            <div class="attach-title">Terminal mô phỏng Menu 1 / 16 / 17 / 18 &amp; Bảng so sánh giả lập</div>
+                            <div class="attach-desc">Giao diện Console tối riêng biệt kèm lưu ý an toàn tài khoản.</div>
+                        </div>
+                        <span class="attach-btn">Mở Lab</span>
+                    </div>
+                </a>
+
+                <div class="post-stats">
+                    <span class="react-icons"><span class="react-dot">👍</span> <span class="like-count" data-base="215">215</span></span>
+                    <span>Rủi ro cao · Dùng acc phụ</span>
+                </div>
+
+                <div class="post-actions">
+                    <button type="button" class="act-btn like-btn" data-id="google-one">👍 Thích</button>
+                    <button type="button" class="act-btn save-btn" data-id="google-one">🔖 Lưu bài</button>
+                    <button type="button" class="act-btn" data-copy="https://minhquandev.ggff.net/san-goi-google-one-an/">↗ Chia sẻ</button>
+                </div>
+            </article>
+
+            <div class="fb-card empty-state" id="emptyState">
+                Không tìm thấy bài viết phù hợp. Bấm lại «Tất cả bài» để xem toàn bộ bảng tin.
             </div>
+        </main>
 
-            <a
-                href="/skills-antigravity/"
-                class="lead-story feed-card"
-                data-cat="antigravity"
-                data-search="skills antigravity 20 lệnh slash commands btw compact plan grill-me learn goal browser schedule automation teamwork boost swarm"
-            >
-                <div class="story-meta">
-                    <span class="badge b-violet">Tiêu điểm · 20 Lệnh</span>
-                    <span class="story-route">/skills-antigravity/</span>
-                    <span class="story-route">Giao diện Prism App</span>
+        <aside class="fb-right" aria-label="Thông tin bên phải">
+            <div class="rail-heading"><span>Ghim nổi bật</span></div>
+            <a href="/skills-antigravity/" class="sponsor-card">
+                <div class="sponsor-thumb st-2">/skills</div>
+                <div>
+                    <div class="sponsor-title">Kho 20 Skills Antigravity</div>
+                    <div class="sponsor-sub">minhquandev.ggff.net</div>
                 </div>
-                <h1>Tra cứu toàn bộ Lệnh &amp; Skills trên Google Antigravity</h1>
-                <p>
-                    Chuyển sang giao diện tra cứu chuyên biệt gồm 20 Slash Commands tích hợp sẵn: điều khiển ngữ cảnh, lập kế hoạch, chạy tự chủ multi-agent và mở rộng hệ thống kèm copy nhanh mẫu câu.
-                </p>
-                <div class="chip-row">
-                    <span>/plan</span>
-                    <span>/grill-me</span>
-                    <span>/compact</span>
-                    <span>/goal</span>
-                    <span>/teamwork</span>
-                    <span>/swarm</span>
+            </a>
+            <a href="/verify-antigravity-khong-can-sms/" class="sponsor-card">
+                <div class="sponsor-thumb st-3">QR LENS</div>
+                <div>
+                    <div class="sponsor-title">Verify không cần SMS</div>
+                    <div class="sponsor-sub">Google Lens Playbook</div>
                 </div>
-                <span class="read-cta">Mở trang tra cứu Skills Antigravity →</span>
             </a>
 
-            <div class="feed-list">
-                <a
-                    href="/verify-antigravity-khong-can-sms/"
-                    class="feed-item feed-card"
-                    data-cat="verify"
-                    data-search="verify antigravity không cần sms google lens quét mã qr xác minh trực tiếp không dùng zalo email"
-                >
-                    <div class="story-meta">
-                        <span class="badge b-emerald">Mẹo Verify</span>
-                        <span class="story-route">/verify-antigravity-khong-can-sms/</span>
-                        <span class="story-route">Checklist tương tác</span>
-                    </div>
-                    <h2>Hướng dẫn Verify Antigravity không cần SMS bằng Google Lens</h2>
-                    <p>
-                        Khi gặp yêu cầu SMS Verify lúc đăng nhập Antigravity, đừng vội gửi SMS — dùng trực tiếp Google Lens quét mã QR, không cần đăng nhập email trên điện thoại và tuyệt đối tránh app bên thứ ba.
-                    </p>
-                    <span class="read-cta">Đọc hướng dẫn Verify QR →</span>
-                </a>
+            <hr class="rail-divider">
+            <div class="rail-heading"><span>Liên hệ &amp; Trạng thái</span></div>
 
-                <a
-                    href="/san-goi-google-one-an/"
-                    class="feed-item feed-card"
-                    data-cat="google-one"
-                    data-search="google one gói miễn phí ẩn backend ai plus 400gb 12 tháng ai pro 5tb ldplayer 9 android 9 mumu android 15 webview 16 17 18"
-                >
-                    <div class="story-meta">
-                        <span class="badge b-rose">Thủ thuật · Rủi ro cao</span>
-                        <span class="story-route">/san-goi-google-one-an/</span>
-                        <span class="story-route">Lab Terminal Guide</span>
-                    </div>
-                    <h2>Lật tẩy &amp; quét gói miễn phí ẩn backend Google One (AI Plus 400GB / AI Pro 5TB)</h2>
-                    <p>
-                        Quy trình dùng giả lập LDPlayer 9 (Android 9) vượt giới hạn giao diện, nhập 1 chuẩn bị môi trường, chọn menu 16/17/18 ép mở trang thanh toán và đối chiếu 0 đồng trên tài khoản phụ.
-                    </p>
-                    <span class="read-cta">Mở tài liệu quy trình →</span>
-                </a>
+            <div class="contact-row">
+                <div class="online-wrap">
+                    <img src="/icon-192.png" alt="Minh Quân Dev">
+                    <span class="online-dot"></span>
+                </div>
+                <span>Đoàn Minh Quân (Online)</span>
             </div>
 
-            <div class="empty-feed" id="emptyFeed">
-                Không có bài viết nào khớp với bộ lọc hiện tại.
-            </div>
-        </section>
+            <button type="button" class="contact-row" data-copy="doanminhquan3322@gmail.com">
+                <div class="online-wrap">
+                    <span class="online-badge">✉️</span>
+                    <span class="online-dot"></span>
+                </div>
+                <span>doanminhquan3322@gmail.com</span>
+            </button>
 
-        <aside class="rail">
-            <div class="rail-box">
-                <div class="rail-title">Tác giả &amp; Kênh</div>
-                <h3>Đoàn Minh Quân</h3>
-                <p>Phát triển hệ thống Web, API, Automation và chia sẻ tài liệu thực chiến tại <strong>minhquandev.ggff.net</strong>.</p>
-                <ul class="rail-links">
-                    <li>
-                        <a href="https://github.com/azmedia2006" target="_blank" rel="noopener noreferrer">
-                            <span>GitHub (@azmedia2006)</span>
-                            <span>↗</span>
-                        </a>
-                    </li>
-                    <li>
-                        <button type="button" class="rail-copy" data-copy="doanminhquan3322@gmail.com">
-                            <span>doanminhquan3322@gmail.com</span>
-                            <span>Copy</span>
-                        </button>
-                    </li>
-                </ul>
-            </div>
+            <a href="https://github.com/azmedia2006" target="_blank" rel="noopener noreferrer" class="contact-row">
+                <div class="online-wrap">
+                    <span class="online-badge">💻</span>
+                    <span class="online-dot"></span>
+                </div>
+                <span>github.com/azmedia2006</span>
+            </a>
 
-            <div class="rail-box">
-                <div class="rail-title">Chuyển trang nhanh</div>
-                <ul class="rail-links">
-                    <li><a href="/skills-antigravity/"><span>Skills Antigravity (20)</span><span>→</span></a></li>
-                    <li><a href="/verify-antigravity-khong-can-sms/"><span>Verify QR không cần SMS</span><span>→</span></a></li>
-                    <li><a href="/san-goi-google-one-an/"><span>Quét Google One ẩn</span><span>→</span></a></li>
-                </ul>
-            </div>
+            <button type="button" class="contact-row" data-copy="https://minhquandev.ggff.net/">
+                <div class="online-wrap">
+                    <span class="online-badge">🌐</span>
+                    <span class="online-dot"></span>
+                </div>
+                <span>minhquandev.ggff.net</span>
+            </button>
         </aside>
-    </main>
-
-    <footer class="footer-bar">
-        <span>© <span id="year">2026</span> MINH QUÂN DEV · minhquandev.ggff.net</span>
-        <span>GitHub Pages · Static Multi-Layout</span>
-    </footer>
+    </div>
 
     <div class="toast" id="toast"></div>
 
     <script>
       (() => {
-        const yearEl = document.getElementById('year');
-        if (yearEl) yearEl.textContent = String(new Date().getFullYear());
-
         const themeBtn = document.getElementById('themeBtn');
         const themeMeta = document.getElementById('themeColorMeta');
         const iconSun = document.getElementById('iconSun');
@@ -182,6 +348,7 @@
         let toastTimer = null;
 
         function showToast(msg) {
+          if (!toast) return;
           toast.textContent = msg;
           toast.classList.add('show');
           clearTimeout(toastTimer);
@@ -191,12 +358,12 @@
         function applyTheme(mode) {
           if (mode === 'dark') {
             document.documentElement.setAttribute('data-theme', 'dark');
-            themeMeta?.setAttribute('content', '#0c1018');
+            themeMeta?.setAttribute('content', '#242526');
             if (iconSun) iconSun.style.display = 'block';
             if (iconMoon) iconMoon.style.display = 'none';
           } else {
             document.documentElement.removeAttribute('data-theme');
-            themeMeta?.setAttribute('content', '#f6f7f9');
+            themeMeta?.setAttribute('content', '#ffffff');
             if (iconSun) iconSun.style.display = 'none';
             if (iconMoon) iconMoon.style.display = 'block';
           }
@@ -213,52 +380,126 @@
           applyTheme(dark ? 'light' : 'dark');
         });
 
-        const catTabs = document.querySelectorAll('.cat-tab');
-        const feedSearch = document.getElementById('feedSearch');
-        const cards = document.querySelectorAll('.feed-card');
-        const emptyFeed = document.getElementById('emptyFeed');
+        let likedSet = new Set();
+        let savedSet = new Set();
+        try {
+          likedSet = new Set(JSON.parse(localStorage.getItem('mq_liked') || '[]'));
+          savedSet = new Set(JSON.parse(localStorage.getItem('mq_saved') || '[]'));
+        } catch {}
+
+        function syncReactions() {
+          document.querySelectorAll('.like-btn').forEach((btn) => {
+            const id = btn.dataset.id;
+            const on = likedSet.has(id);
+            btn.classList.toggle('liked', on);
+            btn.textContent = on ? '👍 Đã thích' : '👍 Thích';
+            const post = btn.closest('.post');
+            const cnt = post?.querySelector('.like-count');
+            if (cnt) {
+              const base = Number(cnt.dataset.base || '0');
+              cnt.textContent = String(base + (on ? 1 : 0));
+            }
+          });
+          document.querySelectorAll('.save-btn').forEach((btn) => {
+            const id = btn.dataset.id;
+            const on = savedSet.has(id);
+            btn.classList.toggle('saved', on);
+            btn.textContent = on ? '🔖 Đã lưu' : '🔖 Lưu bài';
+          });
+        }
+        syncReactions();
+
+        document.querySelectorAll('.like-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const id = btn.dataset.id;
+            if (!id) return;
+            if (likedSet.has(id)) likedSet.delete(id);
+            else likedSet.add(id);
+            try { localStorage.setItem('mq_liked', JSON.stringify([...likedSet])); } catch {}
+            syncReactions();
+          });
+        });
+
+        document.querySelectorAll('.save-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const id = btn.dataset.id;
+            if (!id) return;
+            if (savedSet.has(id)) {
+              savedSet.delete(id);
+              showToast('Đã bỏ khỏi mục đã lưu');
+            } else {
+              savedSet.add(id);
+              showToast('Đã lưu bài viết');
+            }
+            try { localStorage.setItem('mq_saved', JSON.stringify([...savedSet])); } catch {}
+            syncReactions();
+            if (activeCat === 'saved') renderFeed();
+          });
+        });
+
+        const searchInput = document.getElementById('feedSearch');
+        const filterBtns = document.querySelectorAll('[data-cat]');
+        const posts = document.querySelectorAll('.post');
+        const emptyState = document.getElementById('emptyState');
         let activeCat = 'all';
 
         const norm = (s) => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
 
-        function filterFeed() {
-          const q = norm(feedSearch?.value.trim());
-          let shown = 0;
-          cards.forEach((card) => {
-            const okCat = activeCat === 'all' || card.dataset.cat === activeCat;
-            const okQ = !q || norm(card.dataset.search + ' ' + card.textContent).includes(q);
-            const show = okCat && okQ;
-            card.style.display = show ? 'block' : 'none';
-            if (show) shown++;
+        function renderFeed() {
+          const q = norm(searchInput?.value.trim());
+          let count = 0;
+          posts.forEach((post) => {
+            const okCat =
+              activeCat === 'all' ||
+              (activeCat === 'saved' ? savedSet.has(post.dataset.id) : post.dataset.cat === activeCat);
+            const okText = !q || norm((post.dataset.search || '') + ' ' + post.textContent).includes(q);
+            const show = okCat && okText;
+            post.style.display = show ? 'block' : 'none';
+            if (show) count++;
           });
-          if (emptyFeed) emptyFeed.style.display = shown === 0 ? 'block' : 'none';
+          if (emptyState) emptyState.style.display = count === 0 ? 'block' : 'none';
         }
 
-        catTabs.forEach((tab) => {
-          tab.addEventListener('click', () => {
-            activeCat = tab.dataset.cat || 'all';
-            catTabs.forEach((t) => t.classList.toggle('active', t === tab));
-            filterFeed();
+        filterBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeCat = btn.dataset.cat || 'all';
+            filterBtns.forEach((b) => b.classList.toggle('active', b.dataset.cat === activeCat));
+            renderFeed();
           });
         });
 
-        feedSearch?.addEventListener('input', filterFeed);
+        searchInput?.addEventListener('input', renderFeed);
 
         document.querySelectorAll('[data-copy]').forEach((btn) => {
           btn.addEventListener('click', () => {
-            const v = btn.dataset.copy;
-            if (!v) return;
+            const val = btn.dataset.copy;
+            if (!val) return;
             if (navigator.clipboard && window.isSecureContext) {
-              navigator.clipboard.writeText(v).then(() => showToast('Đã sao chép: ' + v)).catch(() => showToast(v));
+              navigator.clipboard.writeText(val).then(() => showToast('Đã sao chép: ' + val)).catch(() => showToast(val));
             } else {
-              showToast(v);
+              showToast(val);
             }
           });
         });
 
+        let deferredPrompt = null;
+        const installBtn = document.getElementById('installBtn');
+        window.addEventListener('beforeinstallprompt', (e) => {
+          e.preventDefault();
+          deferredPrompt = e;
+          installBtn?.classList.remove('hidden');
+        });
+        installBtn?.addEventListener('click', async () => {
+          if (!deferredPrompt) return;
+          deferredPrompt.prompt();
+          await deferredPrompt.userChoice;
+          deferredPrompt = null;
+          installBtn.classList.add('hidden');
+        });
+
         if ('serviceWorker' in navigator) {
           window.addEventListener('load', () => {
-            navigator.serviceWorker.register('/sw.js?v=5').catch(() => {});
+            navigator.serviceWorker.register('/sw.js?v=6').catch(() => {});
           });
         }
       })();
