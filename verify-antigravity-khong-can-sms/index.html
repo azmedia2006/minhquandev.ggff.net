@@ -3,97 +3,98 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-    <title>Verify Antigravity không cần SMS bằng Google Lens | minhquandev.ggff.net</title>
-    <meta name="description" content="Hướng dẫn Verify Antigravity không cần gửi SMS: dùng Google Lens quét mã QR trực tiếp, không dùng Zalo hay app bên thứ ba.">
-    <meta name="theme-color" content="#f1f7f5" id="themeColorMeta">
+    <title>Verify Antigravity không cần SMS — Google Lens Studio | minhquandev.ggff.net</title>
+    <meta name="description" content="Hướng dẫn Verify Antigravity không cần gửi SMS: quét mã QR trực tiếp bằng Google Lens, không cần đăng nhập email trên điện thoại, tránh Zalo/app bên thứ ba.">
+    <meta name="theme-color" content="#faf7f0" id="themeColorMeta">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
-    <link rel="stylesheet" href="/verify.css?v=4">
+    <link rel="stylesheet" href="/verify.css?v=5">
 </head>
 <body>
-    <header class="v-top">
-        <div class="v-top-inner">
-            <a href="/" class="v-back">← Bảng tin MINH QUÂN DEV</a>
-            <div class="v-nav">
+    <header class="topbar-strip">
+        <div class="topbar-strip-inner">
+            <a href="/" class="back-pill">← Bảng tin MINH QUÂN DEV</a>
+            <div class="strip-links">
                 <a href="/skills-antigravity/">Skills Antigravity</a>
                 <a href="/san-goi-google-one-an/">Google One ẩn</a>
-                <button class="v-theme" id="themeBtn" aria-label="Đổi giao diện Sáng / Tối">◐</button>
+                <button type="button" class="theme-dot-btn" id="themeBtn" aria-label="Đổi Sáng / Tối">◐</button>
             </div>
         </div>
     </header>
 
-    <main class="v-wrap">
-        <section class="v-hero">
-            <span class="v-tag">MẸO VERIFY · GOOGLE LENS QR</span>
-            <h1>Hướng dẫn Verify Antigravity không cần SMS</h1>
-            <p>
-                Khi gặp yêu cầu <strong>SMS Verify</strong> lúc đăng nhập Antigravity, đừng vội gửi SMS. Hãy thử dùng <strong>Google Lens</strong> để quét mã QR và thực hiện xác minh trực tiếp.
-            </p>
-        </section>
-
-        <section class="v-flow" aria-label="Sơ đồ quy trình">
-            <div class="v-node">
-                <span>BƯỚC 01 · MÀN HÌNH PC</span>
-                <strong>Mở mã QR Verify</strong>
-                <p>Giữ nguyên màn hình xác minh hiển thị mã QR trên Antigravity, bỏ qua thao tác gửi SMS.</p>
-            </div>
-            <div class="v-node">
-                <span>BƯỚC 02 · GOOGLE LENS</span>
-                <strong>Quét trực tiếp bằng Lens</strong>
-                <p>Mở ứng dụng Google Lens trên điện thoại (không cần đăng nhập sẵn email cần xác minh).</p>
-            </div>
-            <div class="v-node">
-                <span>BƯỚC 03 · KẾT QUẢ</span>
-                <strong>Hoàn tất không cần SMS</strong>
-                <p>Xác minh trực tiếp theo luồng QR tùy trường hợp và yêu cầu xác minh của Google.</p>
-            </div>
-        </section>
-
-        <section class="v-checklist">
-            <div class="v-check-head">
-                <h2>Checklist thực hiện</h2>
-                <span class="v-progress" id="progressBadge">0/3 bước</span>
-            </div>
-            <div class="v-steps">
-                <label class="v-step">
-                    <input type="checkbox" class="step-box">
-                    <div>
-                        <strong>1. Chỉ sử dụng Google Lens để quét mã QR</strong>
-                        <p>Dùng camera tích hợp Google Lens gốc trên Android/iOS hoặc ứng dụng Google.</p>
+    <main class="studio">
+        <aside class="phone-stage" aria-label="Mô phỏng quét QR Google Lens">
+            <div class="phone-bezel">
+                <div class="phone-notch"></div>
+                <div class="lens-screen">
+                    <span class="lens-badge" id="lensBadge">BƯỚC 1 · GOOGLE LENS</span>
+                    <div class="qr-frame" aria-hidden="true">
+                        <svg width="118" height="118" viewBox="0 0 24 24" fill="#141916">
+                            <path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm13-2h3v2h-3v-2zm-5 0h2v4h-2v-4zm4 4h4v4h-4v-4zm-4 2h2v2h-2v-2zm2-2h2v2h-2v-2z"/>
+                        </svg>
                     </div>
-                </label>
-                <label class="v-step">
-                    <input type="checkbox" class="step-box">
-                    <div>
-                        <strong>2. Không cần gửi SMS Verify</strong>
-                        <p>Thực hiện xác minh trực tiếp qua luồng quét QR mà không nhắn tin SMS.</p>
-                    </div>
-                </label>
-                <label class="v-step">
-                    <input type="checkbox" class="step-box">
-                    <div>
-                        <strong>3. Điện thoại không cần đăng nhập email đang cần xác minh</strong>
-                        <p>Có thể quét bằng điện thoại bất kỳ có cài Google Lens, áp dụng tùy trường hợp của Google.</p>
-                    </div>
-                </label>
+                    <p class="lens-caption" id="lensCaption">Mở Google Lens trên điện thoại và đưa camera vào mã QR xác minh.</p>
+                </div>
+            </div>
+            <div class="phone-meta">
+                <div class="pm-box pm-ok">✓ Chỉ Google Lens</div>
+                <div class="pm-box pm-no">✕ Không Zalo / 3rd-party</div>
+            </div>
+        </aside>
+
+        <section class="guide-body">
+            <header class="editorial-head">
+                <div class="ed-kicker">HƯỚNG DẪN XÁC MINH · NO SMS</div>
+                <h1>Verify Antigravity không cần SMS</h1>
+                <p>
+                    Bạn nào gặp yêu cầu <strong>SMS Verify</strong> khi đăng nhập Antigravity thì đừng vội gửi SMS. Hãy thử sử dụng <strong>Google Lens</strong> để quét mã QR và thực hiện xác minh trực tiếp.
+                </p>
+            </header>
+
+            <div class="stepper-card">
+                <div class="stepper-tabs" role="tablist">
+                    <button type="button" class="s-tab active" data-step="1">1. Dùng Google Lens</button>
+                    <button type="button" class="s-tab" data-step="2">2. Không gửi SMS</button>
+                    <button type="button" class="s-tab" data-step="3">3. Không cần Login Mail</button>
+                </div>
+
+                <div class="step-panel active" id="panel-1">
+                    <h2>1️⃣ Chỉ sử dụng Google Lens để quét mã QR</h2>
+                    <p>Mở Google Lens trên điện thoại (camera Google hoặc ứng dụng Google) để quét trực tiếp mã QR hiện trên màn hình đăng nhập Antigravity.</p>
+                </div>
+                <div class="step-panel" id="panel-2">
+                    <h2>2️⃣ Không cần gửi SMS Verify</h2>
+                    <p>Bỏ qua thao tác gửi tin nhắn SMS xác minh — tiến hành xác thực trực tiếp qua liên kết từ mã QR vừa quét.</p>
+                </div>
+                <div class="step-panel" id="panel-3">
+                    <h2>3️⃣ Điện thoại không cần đăng nhập tài khoản email đang cần xác minh</h2>
+                    <p>Có thể dùng điện thoại không đăng nhập sẵn tài khoản đó. Thực hiện đúng quy trình có thể hoàn tất Verify mà không cần SMS, tùy trường hợp và yêu cầu xác minh của Google.</p>
+                </div>
+
+                <div class="all-steps">
+                    <label class="rule-row">
+                        <input type="checkbox" class="chk-step">
+                        <span>Đã mở <strong>Google Lens</strong> (không dùng ứng dụng quét QR khác)</span>
+                    </label>
+                    <label class="rule-row">
+                        <input type="checkbox" class="chk-step">
+                        <span>Đã bỏ qua bước gửi <strong>SMS Verify</strong></span>
+                    </label>
+                    <label class="rule-row">
+                        <input type="checkbox" class="chk-step">
+                        <span>Hoàn tất xác minh QR trực tiếp (tùy trường hợp của Google)</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="warn-stamp">
+                <strong>📢 LƯU Ý BẮT BUỘC:</strong> Không sử dụng <strong>Zalo</strong> hoặc bất kỳ ứng dụng quét QR bên thứ ba nào khác. Chỉ dùng <strong>Google Lens</strong>.
+            </div>
+
+            <div class="note-stamp">
+                💬 Nếu bạn đã biết mẹo này có thể bỏ qua — nội dung tổng hợp lại để những bạn đang gặp lỗi SMS Verify dễ tra cứu và áp dụng khi cần.
             </div>
         </section>
-
-        <section class="v-compare">
-            <div class="v-do">
-                <h3>✓ NÊN DÙNG</h3>
-                <p><strong>Google Lens</strong> — Công cụ duy nhất được khuyến nghị để quét mã QR xác minh trong mẹo này.</p>
-            </div>
-            <div class="v-dont">
-                <h3>✕ LƯU Ý TRÁNH</h3>
-                <p><strong>Không dùng Zalo</strong> hoặc bất kỳ ứng dụng quét QR bên thứ ba nào khác vì có thể làm sai luồng xác minh.</p>
-            </div>
-        </section>
-
-        <div class="v-foot-links">
-            <a href="/" class="v-btn">← Quay lại Bảng tin</a>
-            <a href="/skills-antigravity/" class="v-btn v-btn-primary">Mở trang Skills Antigravity →</a>
-        </div>
     </main>
 
     <script>
@@ -103,10 +104,10 @@
         function applyTheme(m) {
           if (m === 'dark') {
             document.documentElement.setAttribute('data-theme', 'dark');
-            meta?.setAttribute('content', '#081310');
+            meta?.setAttribute('content', '#111512');
           } else {
             document.documentElement.removeAttribute('data-theme');
-            meta?.setAttribute('content', '#f1f7f5');
+            meta?.setAttribute('content', '#faf7f0');
           }
           try { localStorage.setItem('agy_prism_theme', m); } catch {}
         }
@@ -115,17 +116,34 @@
           applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
         });
 
-        const boxes = document.querySelectorAll('.step-box');
-        const badge = document.getElementById('progressBadge');
-        function sync() {
-          let done = 0;
-          boxes.forEach((b) => {
-            b.closest('.v-step')?.classList.toggle('done', b.checked);
-            if (b.checked) done++;
+        const captions = {
+          '1': ['BƯỚC 1 · GOOGLE LENS', 'Mở Google Lens trên điện thoại và đưa camera vào mã QR xác minh.'],
+          '2': ['BƯỚC 2 · BỎ QUA SMS', 'Không cần gửi SMS Verify — mở liên kết xác minh trực tiếp từ mã QR.'],
+          '3': ['BƯỚC 3 · KHÔNG CẦN LOGIN', 'Điện thoại không cần đăng nhập sẵn email đang cần Verify.']
+        };
+
+        const tabs = document.querySelectorAll('.s-tab');
+        const panels = document.querySelectorAll('.step-panel');
+        const lensBadge = document.getElementById('lensBadge');
+        const lensCaption = document.getElementById('lensCaption');
+
+        tabs.forEach((tab) => {
+          tab.addEventListener('click', () => {
+            const step = tab.dataset.step;
+            tabs.forEach((t) => t.classList.toggle('active', t === tab));
+            panels.forEach((p) => p.classList.toggle('active', p.id === 'panel-' + step));
+            if (captions[step]) {
+              if (lensBadge) lensBadge.textContent = captions[step][0];
+              if (lensCaption) lensCaption.textContent = captions[step][1];
+            }
           });
-          if (badge) badge.textContent = done + '/' + boxes.length + ' bước';
-        }
-        boxes.forEach((b) => b.addEventListener('change', sync));
+        });
+
+        document.querySelectorAll('.chk-step').forEach((box) => {
+          box.addEventListener('change', () => {
+            box.closest('.rule-row')?.classList.toggle('checked', box.checked);
+          });
+        });
       })();
     </script>
 </body>
