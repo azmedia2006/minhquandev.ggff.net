@@ -41,7 +41,7 @@ Mỗi tuyến nội dung được thiết kế giao diện riêng phù hợp v�
 ├── styles.css                                # CSS giao diện Prism App (/skills-antigravity/)
 ├── script.js                                 # Logic tìm kiếm, lọc, copy, Dark Mode & đăng ký Service Worker
 ├── manifest.webmanifest                      # Cấu hình cài đặt PWA
-├── sw.js                                     # Service Worker cache ngoại tuyến (antigravity-pwa-v11)
+├── sw.js                                     # Service Worker cache ngoại tuyến (antigravity-pwa-v13)
 ├── icon-180.png / icon-192.png / icon-512.png
 ├── icon.svg
 ├── CNAME                                     # Custom domain: minhquandev.ggff.net
