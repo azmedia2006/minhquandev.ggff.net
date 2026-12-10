@@ -838,6 +838,7 @@ a {
 .lb-blue { border-left: 4px solid var(--fb-blue); }
 .lb-green { border-left: 4px solid var(--fb-green); }
 .lb-rose { border-left: 4px solid var(--fb-rose); }
+.lb-amber { border-left: 4px solid #d97706; }
 
 .link-kicker {
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;

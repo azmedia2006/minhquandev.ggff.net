@@ -17,6 +17,7 @@ Mỗi tuyến nội dung được thiết kế giao diện riêng phù hợp v�
 | [`/skills-antigravity/`](https://minhquandev.ggff.net/skills-antigravity/) | Tra cứu **20 Lệnh & Skills** trên Google Antigravity | **Antigravity Prism App** (sidebar danh mục, tìm kiếm không dấu, copy nhanh, PWA) |
 | [`/verify-antigravity-khong-can-sms/`](https://minhquandev.ggff.net/verify-antigravity-khong-can-sms/) | Hướng dẫn **Verify Antigravity không cần SMS** (Google Lens QR) | **Bài viết tối giản** (kiểu ghi chú đọc tập trung, Sáng/Tối) |
 | [`/san-goi-google-one-an/`](https://minhquandev.ggff.net/san-goi-google-one-an/) | Quy trình quét gói miễn phí ẩn backend **Google One** (400GB / 5TB) | **Tài liệu kỹ thuật** (mục lục bên trái, bảng so sánh & ghi chú cảnh báo, Sáng/Tối) |
+| [`/mien-phi-ten-mien-cv-ola/`](https://minhquandev.ggff.net/mien-phi-ten-mien-cv-ola/) | Nhận miễn phí **tên miền .CV 1 năm** tại Ola.cv (mã `HAXIN26`) | **Phiếu ưu đãi gọn** (copy mã khuyến mãi, 4 bước nhận, DNS Cloudflare) |
 
 ---
 
@@ -33,11 +34,14 @@ Mỗi tuyến nội dung được thiết kế giao diện riêng phù hợp v�
 ├── verify.css                                # CSS giao diện checklist Verify
 ├── san-goi-google-one-an/
 │   └── index.html                            # Bài viết quét ưu đãi ẩn Google One (lab.css)
-├── lab.css                                   # CSS giao diện terminal lab
+├── lab.css                                   # CSS trang tài liệu kỹ thuật
+├── mien-phi-ten-mien-cv-ola/
+│   └── index.html                            # Bài viết nhận tên miền .CV miễn phí 1 năm (cv-domain.css)
+├── cv-domain.css                             # CSS trang ưu đãi tên miền .CV
 ├── styles.css                                # CSS giao diện Prism App (/skills-antigravity/)
 ├── script.js                                 # Logic tìm kiếm, lọc, copy, Dark Mode & đăng ký Service Worker
 ├── manifest.webmanifest                      # Cấu hình cài đặt PWA
-├── sw.js                                     # Service Worker cache ngoại tuyến (antigravity-pwa-v4)
+├── sw.js                                     # Service Worker cache ngoại tuyến (antigravity-pwa-v11)
 ├── icon-180.png / icon-192.png / icon-512.png
 ├── icon.svg
 ├── CNAME                                     # Custom domain: minhquandev.ggff.net

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+    <title>Nhận miễn phí tên miền .CV 1 năm tại Ola.cv | minhquandev.ggff.net</title>
+    <meta name="description" content="Hướng dẫn nhận miễn phí tên miền .CV 1 năm trị giá 10 USD tại Ola.cv với mã khuyến mãi HAXIN26, không cần thẻ tín dụng, hỗ trợ host DNS trên Cloudflare.">
+    <meta name="theme-color" content="#f4f6f9" id="themeColorMeta">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+    <link rel="stylesheet" href="/cv-domain.css?v=11">
+</head>
+<body>
+    <header class="cv-bar">
+        <div class="cv-bar-inner">
+            <a href="/" class="cv-back">← Trang chủ minhquandev.ggff.net</a>
+            <nav class="cv-nav" aria-label="Điều hướng">
+                <a href="/skills-antigravity/">Skills Antigravity</a>
+                <a href="/verify-antigravity-khong-can-sms/">Verify QR</a>
+                <a href="/san-goi-google-one-an/">Google One</a>
+                <button type="button" class="cv-theme" id="themeBtn" aria-label="Đổi giao diện Sáng / Tối">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="cv-main">
+        <article class="cv-sheet">
+            <div class="cv-kicker">Ưu đãi tên miền · 1 năm miễn phí</div>
+            <h1>Nhận miễn phí tên miền .CV trong một năm tại Ola.cv</h1>
+            <p class="cv-lead">
+                Ưu đãi trị giá <strong>10 USD</strong> — kích hoạt dễ dàng với chi phí bằng <strong>0</strong>, không yêu cầu thẻ tín dụng và có thể lưu trữ (host) trực tiếp trên <strong>Cloudflare</strong> để quản lý DNS.
+            </p>
+
+            <div class="cv-info-grid">
+                <div class="cv-info-box">
+                    <span class="cv-info-label">Trang đăng ký chính thức</span>
+                    <div class="cv-info-row">
+                        <a href="https://ola.cv/" target="_blank" rel="noopener noreferrer" class="cv-link">https://ola.cv/</a>
+                        <a href="https://ola.cv/" target="_blank" rel="noopener noreferrer" class="cv-btn-go">Mở Ola.cv ↗</a>
+                    </div>
+                </div>
+                <div class="cv-info-box">
+                    <span class="cv-info-label">Mã khuyến mãi thanh toán</span>
+                    <div class="cv-info-row">
+                        <span class="cv-code">HAXIN26</span>
+                        <button type="button" class="cv-btn-copy" id="copyCodeBtn" data-copy="HAXIN26">Sao chép mã</button>
+                    </div>
+                </div>
+            </div>
+
+            <h2>Các bước thực hiện</h2>
+            <ol class="cv-steps">
+                <li>Truy cập <a href="https://ola.cv/" target="_blank" rel="noopener noreferrer" class="cv-link">https://ola.cv/</a>, sau đó đăng ký tài khoản hoặc đăng nhập vào <strong>Ola.cv</strong>.</li>
+                <li>Tìm kiếm tên miền <code>.cv</code> mà bạn muốn và thêm vào giỏ hàng.</li>
+                <li>Nhập mã khuyến mãi <code>HAXIN26</code> tại bước thanh toán.</li>
+                <li>Kiểm tra để đảm bảo tổng chi phí đã giảm về <code>0,00 USD</code>, sau đó hoàn tất quy trình thanh toán.</li>
+            </ol>
+
+            <div class="cv-summary">
+                <strong>Lưu ý:</strong> Không cần thẻ tín dụng — tên miền sau khi kích hoạt có thể trỏ nameserver để quản lý DNS trên Cloudflare. Nên đăng ký sớm trong thời gian mã khuyến mãi vẫn còn hiệu lực.
+            </div>
+
+            <footer class="cv-foot">
+                <a href="/">← Quay lại bảng tin</a>
+                <a href="/skills-antigravity/">Xem 20 Skills Antigravity →</a>
+            </footer>
+        </article>
+    </main>
+
+    <script>
+      (() => {
+        const btn = document.getElementById('themeBtn');
+        const meta = document.getElementById('themeColorMeta');
+        function applyTheme(m) {
+          if (m === 'dark') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+            meta?.setAttribute('content', '#0f141c');
+          } else {
+            document.documentElement.removeAttribute('data-theme');
+            meta?.setAttribute('content', '#f4f6f9');
+          }
+          try { localStorage.setItem('agy_prism_theme', m); } catch {}
+        }
+        try { const s = localStorage.getItem('agy_prism_theme'); if (s) applyTheme(s); } catch {}
+        btn?.addEventListener('click', () => {
+          applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+        });
+
+        const copyBtn = document.getElementById('copyCodeBtn');
+        copyBtn?.addEventListener('click', () => {
+          const val = copyBtn.dataset.copy;
+          if (!val) return;
+          if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(val).then(() => {
+              copyBtn.textContent = 'Đã chép';
+              setTimeout(() => { copyBtn.textContent = 'Sao chép mã'; }, 1200);
+            }).catch(() => {});
+          }
+        });
+      })();
+    </script>
+</body>
+</html>
