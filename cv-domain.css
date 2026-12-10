@@ -250,6 +250,21 @@ body {
   border-radius: 10px;
   padding: 14px 16px;
   font-size: 14.5px;
+  margin-bottom: 12px;
+}
+
+.cv-support {
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 14.5px;
+  color: var(--text);
+}
+
+.cv-support p + p {
+  margin-top: 6px;
 }
 
 .cv-foot {
