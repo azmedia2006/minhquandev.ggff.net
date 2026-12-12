@@ -170,7 +170,7 @@ a {
   align-items: center;
   justify-content: center;
   gap: 6px;
-  padding: 0 16px;
+  padding: 0 12px;
   text-decoration: none;
   font-size: 13.5px;
   font-weight: 600;
@@ -1229,6 +1229,12 @@ a {
 }
 
 /* Responsive */
+@media (max-width: 1120px) {
+  .fb-nav-center {
+    display: none;
+  }
+}
+
 @media (max-width: 960px) {
   .fb-nav {
     display: flex;

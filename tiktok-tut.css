@@ -1,0 +1,264 @@
+:root {
+  --bg: #f6f6f7;
+  --surface: #ffffff;
+  --surface-alt: #f8f9fb;
+  --border: #e1e4ea;
+  --text: #111318;
+  --sub: #4c5260;
+  --muted: #767d8c;
+  --accent: #e11d48;
+  --accent-soft: #fff1f2;
+  --warn-bg: #fffbeb;
+  --warn-bd: #d97706;
+  --warn-text: #92400e;
+}
+
+[data-theme="dark"] {
+  --bg: #101216;
+  --surface: #171a20;
+  --surface-alt: #1f232b;
+  --border: #2c313d;
+  --text: #eef0f4;
+  --sub: #a6adbb;
+  --muted: #767f90;
+  --accent: #fb7185;
+  --accent-soft: rgba(251, 113, 133, 0.14);
+  --warn-bg: rgba(217, 119, 6, 0.14);
+  --warn-bd: #f59e0b;
+  --warn-text: #fcd34d;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tt-bar {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.tt-bar-inner {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.tt-back {
+  text-decoration: none;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.tt-back:hover {
+  color: var(--accent);
+}
+
+.tt-nav {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.tt-nav a {
+  text-decoration: none;
+  font-size: 13.5px;
+  color: var(--sub);
+}
+
+.tt-nav a:hover {
+  color: var(--text);
+}
+
+.tt-theme {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--text);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tt-main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 28px 20px 68px;
+}
+
+.tt-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.tt-kicker {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.tt-card h1 {
+  font-size: clamp(23px, 3.4vw, 31px);
+  line-height: 1.28;
+  margin-bottom: 20px;
+}
+
+.tt-card h2 {
+  font-size: 17.5px;
+  font-weight: 700;
+  margin: 22px 0 10px;
+}
+
+.tt-prep {
+  list-style: disc;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 15.5px;
+  color: var(--sub);
+}
+
+.tt-prep strong {
+  color: var(--text);
+}
+
+.tt-steps {
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 15.5px;
+  color: var(--sub);
+}
+
+.tt-steps strong {
+  color: var(--text);
+}
+
+.tt-appeal-box {
+  margin-top: 10px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.tt-appeal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.tt-appeal-label {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.tt-copy-btn {
+  padding: 6px 12px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.tt-copy-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.tt-appeal-text {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--text);
+  user-select: all;
+}
+
+.tt-note {
+  margin-top: 20px;
+  background: var(--warn-bg);
+  border-left: 3px solid var(--warn-bd);
+  color: var(--warn-text);
+  padding: 14px 16px;
+  border-radius: 0 8px 8px 0;
+  font-size: 14.8px;
+}
+
+.tt-foot {
+  margin-top: 26px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.tt-foot a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.tt-foot a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .tt-nav a {
+    display: none;
+  }
+  .tt-main {
+    padding: 16px 14px 56px;
+  }
+  .tt-card {
+    padding: 20px 16px;
+  }
+}

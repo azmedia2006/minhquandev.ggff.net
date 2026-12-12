@@ -18,6 +18,7 @@ Mỗi tuyến nội dung được thiết kế giao diện riêng phù hợp v�
 | [`/verify-antigravity-khong-can-sms/`](https://minhquandev.ggff.net/verify-antigravity-khong-can-sms/) | Hướng dẫn **Verify Antigravity không cần SMS** (Google Lens QR) | **Bài viết tối giản** (kiểu ghi chú đọc tập trung, Sáng/Tối) |
 | [`/san-goi-google-one-an/`](https://minhquandev.ggff.net/san-goi-google-one-an/) | Quy trình quét gói miễn phí ẩn backend **Google One** (400GB / 5TB) | **Tài liệu kỹ thuật** (mục lục bên trái, bảng so sánh & ghi chú cảnh báo, Sáng/Tối) |
 | [`/mien-phi-ten-mien-cv-ola/`](https://minhquandev.ggff.net/mien-phi-ten-mien-cv-ola/) | Nhận miễn phí **tên miền .CV 1 năm** tại Ola.cv (mã `HAXIN26`) | **Phiếu ưu đãi gọn** (copy mã khuyến mãi, 4 bước nhận, DNS Cloudflare) |
+| [`/tut-khang-nghi-cam-chat-tiktok/`](https://minhquandev.ggff.net/tut-khang-nghi-cam-chat-tiktok/) | **TUT Kháng Nghị Cấm Chat TikTok** | **Phiếu hướng dẫn** (chuẩn bị, 4 bước kháng nghị, copy mẫu tiếng Anh) |
 
 ---
 
@@ -38,10 +39,13 @@ Mỗi tuyến nội dung được thiết kế giao diện riêng phù hợp v�
 ├── mien-phi-ten-mien-cv-ola/
 │   └── index.html                            # Bài viết nhận tên miền .CV miễn phí 1 năm (cv-domain.css)
 ├── cv-domain.css                             # CSS trang ưu đãi tên miền .CV
+├── tut-khang-nghi-cam-chat-tiktok/
+│   └── index.html                            # TUT Kháng Nghị Cấm Chat TikTok (tiktok-tut.css)
+├── tiktok-tut.css                            # CSS trang TUT TikTok
 ├── styles.css                                # CSS giao diện Prism App (/skills-antigravity/)
 ├── script.js                                 # Logic tìm kiếm, lọc, copy, Dark Mode & đăng ký Service Worker
 ├── manifest.webmanifest                      # Cấu hình cài đặt PWA
-├── sw.js                                     # Service Worker cache ngoại tuyến (antigravity-pwa-v13)
+├── sw.js                                     # Service Worker cache ngoại tuyến (antigravity-pwa-v14)
 ├── icon-180.png / icon-192.png / icon-512.png
 ├── icon.svg
 ├── CNAME                                     # Custom domain: minhquandev.ggff.net

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+    <title>TUT Kháng Nghị Cấm Chat TikTok | minhquandev.ggff.net</title>
+    <meta name="description" content="Hướng dẫn kháng nghị mở lại tính năng nhắn tin (cấm chat) trên TikTok qua Bộ công cụ doanh nghiệp kèm mẫu nội dung kháng nghị tiếng Anh.">
+    <meta name="theme-color" content="#f6f6f7" id="themeColorMeta">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+    <link rel="stylesheet" href="/tiktok-tut.css?v=14">
+</head>
+<body>
+    <header class="tt-bar">
+        <div class="tt-bar-inner">
+            <a href="/" class="tt-back">← Trang chủ minhquandev.ggff.net</a>
+            <nav class="tt-nav" aria-label="Điều hướng">
+                <a href="/skills-antigravity/">Skills Antigravity</a>
+                <a href="/mien-phi-ten-mien-cv-ola/">Tên miền .CV</a>
+                <a href="/verify-antigravity-khong-can-sms/">Verify QR</a>
+                <button type="button" class="tt-theme" id="themeBtn" aria-label="Đổi giao diện Sáng / Tối">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="tt-main">
+        <article class="tt-card">
+            <span class="tt-kicker">TUT TIKTOK NEW · KHÁNG NGHỊ CẤM CHAT</span>
+            <h1>TUT Kháng Nghị Cấm Chat TikTok</h1>
+
+            <h2>Chuẩn bị</h2>
+            <ul class="tt-prep">
+                <li>Chụp ảnh màn hình thông báo lỗi tại phần nhắn tin, nơi xuất hiện nội dung như: <strong>“Bạn tạm thời bị chặn…”</strong></li>
+                <li>Vào cài đặt TikTok, chuyển ngôn ngữ ứng dụng sang <strong>Tiếng Anh (English)</strong>.</li>
+            </ul>
+
+            <h2>Các bước thực hiện</h2>
+            <ol class="tt-steps">
+                <li>Vào <strong>Hồ sơ → Menu → Bộ công cụ cho doanh nghiệp</strong>.</li>
+                <li>Chọn <strong>Trung tâm tin nhắn → Báo cáo sự cố / Kháng nghị</strong>.</li>
+                <li>Tải lên ảnh chụp màn hình thông báo bị hạn chế nhắn tin.</li>
+                <li>Dán nội dung kháng nghị tiếng Anh bên dưới vào ô mô tả, sau đó bấm <strong>Gửi</strong>.</li>
+            </ol>
+
+            <h2>Nội dung kháng nghị</h2>
+            <div class="tt-appeal-box">
+                <div class="tt-appeal-head">
+                    <span class="tt-appeal-label">Mẫu tiếng Anh</span>
+                    <button type="button" class="tt-copy-btn" id="copyAppealBtn">Sao chép mẫu</button>
+                </div>
+                <p class="tt-appeal-text" id="appealText">Hi TikTok Support Team, my account is currently restricted from sending direct messages. I believe this is a technical error because I always follow TikTok’s Community Guidelines. This feature is very important for my work and daily communication. Please review and restore my messaging function. Thank you!</p>
+            </div>
+
+            <div class="tt-note">
+                <strong>Lưu ý:</strong> Sau khi làm xong, <strong>treo nick và không nhắn tin bừa bãi trong 1 đến 2 giờ</strong> để hệ thống tự động nhả tính năng.
+            </div>
+
+            <footer class="tt-foot">
+                <a href="/">← Quay lại bảng tin</a>
+                <a href="/mien-phi-ten-mien-cv-ola/">Xem ưu đãi tên miền .CV →</a>
+            </footer>
+        </article>
+    </main>
+
+    <script>
+      (() => {
+        const btn = document.getElementById('themeBtn');
+        const meta = document.getElementById('themeColorMeta');
+        function applyTheme(m) {
+          if (m === 'dark') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+            meta?.setAttribute('content', '#101216');
+          } else {
+            document.documentElement.removeAttribute('data-theme');
+            meta?.setAttribute('content', '#f6f6f7');
+          }
+          try { localStorage.setItem('agy_prism_theme', m); } catch {}
+        }
+        try { const s = localStorage.getItem('agy_prism_theme'); if (s) applyTheme(s); } catch {}
+        btn?.addEventListener('click', () => {
+          applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+        });
+
+        const copyBtn = document.getElementById('copyAppealBtn');
+        const appealEl = document.getElementById('appealText');
+        copyBtn?.addEventListener('click', () => {
+          const text = (appealEl?.textContent || '').trim();
+          if (!text) return;
+          if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(text).then(() => {
+              copyBtn.textContent = 'Đã chép';
+              setTimeout(() => { copyBtn.textContent = 'Sao chép mẫu'; }, 1400);
+            }).catch(() => {});
+          }
+        });
+      })();
+    </script>
+</body>
+</html>

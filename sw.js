@@ -1,14 +1,15 @@
-const CACHE_NAME = 'antigravity-pwa-v13';
+const CACHE_NAME = 'antigravity-pwa-v14';
 const ASSETS = [
   '/',
   '/index.html',
   '/avatar-cat.jpg',
-  '/news.css?v=13',
+  '/news.css?v=14',
   '/verify.css?v=10',
   '/lab.css?v=10',
   '/cv-domain.css?v=12',
+  '/tiktok-tut.css?v=14',
   '/styles.css?v=3',
-  '/script.js?v=13',
+  '/script.js?v=14',
   '/skills-antigravity/',
   '/skills-antigravity/index.html',
   '/verify-antigravity-khong-can-sms/',
@@ -17,6 +18,8 @@ const ASSETS = [
   '/san-goi-google-one-an/index.html',
   '/mien-phi-ten-mien-cv-ola/',
   '/mien-phi-ten-mien-cv-ola/index.html',
+  '/tut-khang-nghi-cam-chat-tiktok/',
+  '/tut-khang-nghi-cam-chat-tiktok/index.html',
   '/manifest.webmanifest',
   '/icon-180.png',
   '/icon-192.png',
